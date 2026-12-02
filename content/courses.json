@@ -1,0 +1,24 @@
+{
+  "courses": [
+    {
+      "id": "fte",
+      "path": "content/fte",
+      "code": "AE 4803",
+      "short": "Flight Test",
+      "title": "Intro to Flight Test Engineering",
+      "term": "Spring 2026",
+      "accent": "amber",
+      "description": "Test planning and safety, instrumentation, pitot-static calibration, performance testing (cruise, energy, stall), data standardization, flying and handling qualities."
+    },
+    {
+      "id": "afd",
+      "path": "content/afd",
+      "code": "AE 4531",
+      "short": "Flight Dynamics",
+      "title": "Aircraft Flight Dynamics",
+      "term": "Spring 2026",
+      "accent": "teal",
+      "description": "Rigid-body 6-DOF equations, linearization, stability derivatives, longitudinal and lateral modes, transfer functions, stability augmentation and autopilot design."
+    }
+  ]
+}

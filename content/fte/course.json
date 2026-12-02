@@ -1,0 +1,148 @@
+{
+  "code": "AE 4803",
+  "title": "Intro to Flight Test Engineering",
+  "term": "Spring 2026",
+  "accent": "amber",
+  "index": "index.md",
+  "sections": [
+    {
+      "title": "Topic notes",
+      "numbered": true,
+      "items": [
+        {
+          "slug": "overview",
+          "title": "What flight test is for",
+          "file": "notes/01-overview.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "instrumentation-daq",
+          "title": "Instrumentation and data acquisition",
+          "file": "notes/02-instrumentation-daq.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "test-planning-safety",
+          "title": "Test planning and safety",
+          "file": "notes/03-test-planning-safety.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "test-conduct",
+          "title": "Test conduct: cards, comms, control",
+          "file": "notes/04-test-conduct.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "atmosphere-airspeed",
+          "title": "Standard atmosphere and airspeeds",
+          "file": "notes/05-atmosphere-airspeed.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "pitot-static",
+          "title": "Pitot-static calibration",
+          "file": "notes/06-pitot-static.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "cruise",
+          "title": "Cruise performance",
+          "file": "notes/07-cruise.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "energy-methods",
+          "title": "Energy methods and climb",
+          "file": "notes/08-energy-methods.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "stall-turn",
+          "title": "Stall and turning flight",
+          "file": "notes/09-stall-turn.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "takeoff-landing",
+          "title": "Takeoff and landing",
+          "file": "notes/10-takeoff-landing.md",
+          "kind": "notes",
+          "status": "stub"
+        },
+        {
+          "slug": "standardization-analysis",
+          "title": "Data standardization and analysis",
+          "file": "notes/11-standardization-analysis.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "fq-overview",
+          "title": "Flying qualities overview and parameter estimation",
+          "file": "notes/12-fq-overview.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "longitudinal-stability",
+          "title": "Longitudinal stability testing",
+          "file": "notes/13-longitudinal-stability.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "latdir-hq",
+          "title": "Lateral-directional and handling qualities",
+          "file": "notes/14-latdir-hq.md",
+          "kind": "notes",
+          "status": "stub"
+        }
+      ]
+    },
+    {
+      "title": "Review",
+      "items": [
+        {
+          "slug": "formulas",
+          "title": "Formula sheet",
+          "file": "formulas.md",
+          "wide": true
+        },
+        {
+          "slug": "concepts",
+          "title": "Key concepts",
+          "file": "concepts.md"
+        },
+        {
+          "slug": "flashcards",
+          "title": "Flashcards",
+          "file": "flashcards.md",
+          "type": "flashcards"
+        }
+      ]
+    },
+    {
+      "title": "Practice",
+      "items": [
+        {
+          "slug": "ps1-air-data",
+          "title": "Set 1: atmosphere and air data",
+          "file": "problems/ps1-air-data.md"
+        },
+        {
+          "slug": "ps2-performance",
+          "title": "Set 2: performance and FQ",
+          "file": "problems/ps2-performance.md"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "items": [
+        {
+          "slug": "sources",
+          "title": "Sources and textbook map",
+          "file": "sources.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "code": "AE 4531",
+  "title": "Aircraft Flight Dynamics",
+  "term": "Spring 2026",
+  "accent": "teal",
+  "index": "index.md",
+  "sections": [
+    {
+      "title": "Topic notes",
+      "numbered": true,
+      "items": [
+        {
+          "slug": "frames-euler-angles",
+          "title": "Reference frames and Euler angles",
+          "file": "notes/01-frames-euler-angles.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "six-dof-eom",
+          "title": "Rigid-body 6-DOF equations of motion",
+          "file": "notes/02-six-dof-eom.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "aero-performance-review",
+          "title": "Aerodynamics and performance review",
+          "file": "notes/03-aero-performance-review.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "static-stability-trim",
+          "title": "Static stability, trim and control power",
+          "file": "notes/04-static-stability-trim.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "linearization",
+          "title": "Linearization and stability derivatives",
+          "file": "notes/05-linearization.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "linear-systems-eigen",
+          "title": "Linear systems: eigenvalues and eigenvectors",
+          "file": "notes/06-linear-systems-eigen.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "longitudinal-modes",
+          "title": "Longitudinal modes",
+          "file": "notes/07-longitudinal-modes.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "lateral-modes",
+          "title": "Lateral-directional modes",
+          "file": "notes/08-lateral-modes.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "transfer-functions",
+          "title": "Transfer functions and time response",
+          "file": "notes/09-transfer-functions.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "stability-augmentation",
+          "title": "Stability augmentation",
+          "file": "notes/10-stability-augmentation.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "afcs-design",
+          "title": "Autopilot (AFCS) design",
+          "file": "notes/11-afcs-design.md",
+          "kind": "notes"
+        }
+      ]
+    },
+    {
+      "title": "Review",
+      "items": [
+        {
+          "slug": "formulas",
+          "title": "Formula sheet",
+          "file": "formulas.md",
+          "wide": true
+        },
+        {
+          "slug": "concepts",
+          "title": "Key concepts",
+          "file": "concepts.md"
+        },
+        {
+          "slug": "flashcards",
+          "title": "Flashcards",
+          "file": "flashcards.md",
+          "type": "flashcards"
+        }
+      ]
+    },
+    {
+      "title": "Practice",
+      "items": [
+        {
+          "slug": "ps1-kinematics-eom",
+          "title": "Set 1: kinematics, EOM, trim",
+          "file": "problems/ps1-kinematics-eom.md"
+        },
+        {
+          "slug": "ps2-modes-response",
+          "title": "Set 2: modes and response",
+          "file": "problems/ps2-modes-response.md"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "items": [
+        {
+          "slug": "sources",
+          "title": "Sources and textbook map",
+          "file": "sources.md"
+        }
+      ]
+    }
+  ]
+}

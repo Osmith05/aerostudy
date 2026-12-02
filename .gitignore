@@ -1,0 +1,16 @@
+# Course source documents stay local (copyrighted / distribution-limited)
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.xlsx
+*.mat
+*.avi
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.vscode/

@@ -1,0 +1,36 @@
+{
+  "code": "AE XXXX",
+  "title": "Course Title",
+  "term": "Fall 2026",
+  "accent": "coral",
+  "index": "index.md",
+  "sections": [
+    {
+      "title": "Topic notes",
+      "numbered": true,
+      "items": [
+        { "slug": "first-topic", "title": "First topic", "file": "notes/01-first-topic.md", "kind": "notes", "status": "stub" }
+      ]
+    },
+    {
+      "title": "Review",
+      "items": [
+        { "slug": "formulas", "title": "Formula sheet", "file": "formulas.md", "wide": true },
+        { "slug": "concepts", "title": "Key concepts", "file": "concepts.md" },
+        { "slug": "flashcards", "title": "Flashcards", "file": "flashcards.md", "type": "flashcards" }
+      ]
+    },
+    {
+      "title": "Practice",
+      "items": [
+        { "slug": "ps1", "title": "Set 1", "file": "problems/ps1.md" }
+      ]
+    },
+    {
+      "title": "Reference",
+      "items": [
+        { "slug": "sources", "title": "Sources and textbook map", "file": "sources.md" }
+      ]
+    }
+  ]
+}
