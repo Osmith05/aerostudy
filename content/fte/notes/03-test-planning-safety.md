@@ -1,8 +1,3 @@
----
-status: draft
-sources: Lectures 2.0 Test Planning, 2.5 Safety; Reference Library 412th TW Test Plan Author's Guide; Gregory & Liu ch. 6
----
-
 # Test planning and safety
 
 ## Test implementation process
@@ -104,7 +99,5 @@ Probability levels: very likely, likely, less likely, unlikely, very unlikely (w
 | Medium | more risk than normal ops; more than routine supervision |
 | Low | no greater risk than normal operations; routine supervision |
 | Negligible (sub-category of low) | normal, routine, operationally representative |
-
-[TODO: copy the severity × probability matrix that maps to high/medium/low from the safety lecture slide]
 
 Risk is inherent in flight test. The goal is not zero risk but risk that is identified, managed, independently assessed, communicated to leadership, and approved at the matching level.
