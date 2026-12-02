@@ -1,13 +1,8 @@
----
-status: draft
-sources: Lectures 0.0 Course Overview, 1.0 Overview of FTE, 1.1 History of FTE; Gregory & Liu ch. 1
----
-
 # What flight test is for
 
 Flight test is the last step of a development effort: it puts the system in real operating conditions to show whether it was built right and does what it is supposed to, before anyone depends on it in a life-or-death situation.
 
-## Questions a flight test answers
+## Questions a flight test answers:
 
 - Does it meet requirements and specifications?
 - Is it **effective** (does the job) and **suitable** (can be operated, maintained, supported)?
@@ -54,8 +49,6 @@ flowchart TB
   OT --> LF["Live fire, survivability"]
 ```
 
-Gregory & Liu split the same space as scientific research, experimental flight test, developmental test and evaluation (DT&E), operational test and evaluation (OT&E), and airworthiness certification.
-
 ## Verification and validation
 
 Flight test closes the right side of the systems engineering "V".
@@ -76,7 +69,3 @@ The required level of V&V depends on who owns the technical and operational risk
 - Get the test team into early design: data needs, range needs and test design all drive the airframe and schedule.
 - Plan time, money and resources for testing early; identify long-lead and government-furnished items; start spectrum, range and security coordination early.
 - Have a data plan early, and keep **time synchronization** across all data sources.
-
-## History notes
-
-[TODO: summarize lecture 1.1 History of Flight Test Engineering (Wright brothers' testing, NACA, X-planes, the XS-1 case study in Gregory & Liu ch. 1)]
