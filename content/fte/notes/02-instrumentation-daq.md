@@ -1,11 +1,6 @@
----
-status: draft
-sources: Lectures 1.4 Instrumentation, 1.5 Data Acquisition deep dive, 3.01 Prep for Flight; Gregory & Liu ch. 3–4
----
-
 # Instrumentation and data acquisition
 
-Flight test is the process of obtaining data on a flight vehicle: plan → prepare (ranges/TSPI, instrumentation) → execute → acquire → process → analyze → report. The key to all of it is **accurate and useful data**.
+Flight test is the process of obtaining data on a flight vehicle: plan → prepare → execute → acquire → process → analyze → report. The key to all of it is **accurate and useful data**.
 
 ## Instrumentation system
 
@@ -27,7 +22,7 @@ The instrumentation only has to be **adequate to meet the test objectives**. Cos
 |---|---|---|
 | Range | max amplitude the channel can record | clipping |
 | Resolution | smallest detectable change | small variations missed |
-| Accuracy | closeness to the true value | bias or scatter |
+| Accuracy | closeness to the true value | bias |
 | Precision | repeatability | scatter |
 | Dynamic response | ability to follow a changing input | lag, overshoot, attenuation, phase error |
 
@@ -38,10 +33,6 @@ The instrumentation only has to be **adequate to meet the test objectives**. Cos
 - Deadband: no output change over a band of input
 - Zero shift: constant offset (bias)
 - Calibration error: wrong slope
-
-| | Precise, inaccurate | Accurate, imprecise | Valid |
-|---|---|---|---|
-| Fix | calibration | better transducer | — |
 
 ### Dynamic accuracy
 
@@ -75,8 +66,6 @@ Content above $f_{Nyq}$ folds back and appears as a false low frequency (**alias
 
 Bit depth sets amplitude resolution: an $N$-bit converter over full-scale range $R$ resolves $R/2^N$.
 
-[TODO: add the lecture 1.5 DAQ deep-dive specifics: PCM frame structure, time code (IRIG), bus parameters vs hardwired signals]
-
 ## Typical flight measurements
 
 | Group | Parameters |
@@ -101,6 +90,6 @@ Common transducers: accelerometer (force → volts), strain gage (deformation �
 
 ## Course data logger (YJFC Cessna)
 
-Bolder Flight Systems OnFlight Hub: portable GPS-aided INS and data logger at 50 samples/s. Records attitude, true and magnetic heading, position and altitude, ground speed and track, flight path, rate of climb, load factor, 3-axis accelerations and rates, static pressure and pressure altitude. Exports MATLAB and CSV.
+Bolder Flight Systems OnFlight Hub: portable GPS-aided INS (intertial navigation system) and data logger at 50 samples/s. Records attitude, true and magnetic heading, position and altitude, ground speed and track, flight path, rate of climb, load factor, 3-axis accelerations and rates, static pressure and pressure altitude. Exports MATLAB and CSV.
 
 At 50 Hz, $f_{Nyq} = 25$ Hz, well above rigid-body modes (short period and Dutch roll are around 0.1–1 Hz).
