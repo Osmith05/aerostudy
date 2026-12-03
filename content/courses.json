@@ -19,6 +19,16 @@
       "term": "Spring 2026",
       "accent": "teal",
       "description": "Rigid-body 6-DOF equations, linearization, stability derivatives, longitudinal and lateral modes, transfer functions, stability augmentation and autopilot design."
+    },
+    {
+      "id": "aero",
+      "path": "content/aero",
+      "code": "Aero",
+      "short": "Aerodynamics",
+      "title": "Aerodynamics",
+      "term": "Anderson, 6th ed.",
+      "accent": "coral",
+      "description": "Core equations of aerodynamics with their assumptions, meaning and use: potential flow, airfoils and wings, compressible flow and shocks, viscous flow and boundary layers."
     }
   ]
 }

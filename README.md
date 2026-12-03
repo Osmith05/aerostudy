@@ -8,6 +8,7 @@ Current courses:
 |---|---|---|
 | `fte` | AE 4803 Intro to Flight Test Engineering | Spring 2026 |
 | `afd` | AE 4531 Aircraft Flight Dynamics | Spring 2026 |
+| `aero` | Aerodynamics (Anderson, *Fundamentals of Aerodynamics*, 6th ed.) | self-study |
 
 ## How it works
 
@@ -37,7 +38,9 @@ content/
     formulas.md, concepts.md, flashcards.md, sources.md
     problems/*.md
     img/                  local images and plots
-scripts/make_plots.py     regenerates the generated plots in content/*/img
+scripts/make_plots.py     regenerates the FTE and AFD plots
+scripts/make_aero_plots.py  regenerates the Aerodynamics plots
+scripts/gasdyn.py         compressible-flow relations used for aero plots and worked numbers
 templates/course/         copy this to start a new course
 ```
 
@@ -98,6 +101,7 @@ Page `status` values: `draft` (written, partly unverified), `stub` (outline only
 ```bash
 pip install numpy scipy matplotlib
 python scripts/make_plots.py
+python scripts/make_aero_plots.py
 ```
 
 ## Source material

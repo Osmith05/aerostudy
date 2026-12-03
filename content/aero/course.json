@@ -1,0 +1,157 @@
+{
+  "code": "Aero",
+  "title": "Aerodynamics",
+  "term": "Anderson, Fundamentals of Aerodynamics",
+  "accent": "coral",
+  "index": "index.md",
+  "sections": [
+    {
+      "title": "Topic notes",
+      "numbered": true,
+      "items": [
+        {
+          "slug": "fundamentals",
+          "title": "Forces, coefficients and similarity",
+          "file": "notes/01-fundamentals.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "governing-equations",
+          "title": "Governing equations of fluid motion",
+          "file": "notes/02-governing-equations.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "bernoulli",
+          "title": "Bernoulli, pitot and pressure coefficient",
+          "file": "notes/03-bernoulli.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "potential-flow",
+          "title": "Potential flow and the Kutta-Joukowski theorem",
+          "file": "notes/04-potential-flow.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "thin-airfoil",
+          "title": "Airfoils: thin airfoil theory",
+          "file": "notes/05-thin-airfoil.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "finite-wings",
+          "title": "Finite wings: lifting-line theory",
+          "file": "notes/06-finite-wings.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "compressible-basics",
+          "title": "Compressible flow: thermodynamics and total conditions",
+          "file": "notes/07-compressible-basics.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "normal-shocks",
+          "title": "Speed of sound and normal shocks",
+          "file": "notes/08-normal-shocks.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "oblique-waves",
+          "title": "Oblique shocks and expansion waves",
+          "file": "notes/09-oblique-waves.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "nozzles",
+          "title": "Nozzles, diffusers and wind tunnels",
+          "file": "notes/10-nozzles.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "subsonic-compressible",
+          "title": "Subsonic compressible flow and transonic drag",
+          "file": "notes/11-subsonic-compressible.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "supersonic-hypersonic",
+          "title": "Linearized supersonic, MOC and hypersonic flow",
+          "file": "notes/12-supersonic-hypersonic.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "viscous-basics",
+          "title": "Viscous flow: Navier-Stokes and Couette flow",
+          "file": "notes/13-viscous-basics.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "boundary-layers",
+          "title": "Boundary layers and skin friction",
+          "file": "notes/14-boundary-layers.md",
+          "kind": "notes"
+        }
+      ]
+    },
+    {
+      "title": "Review",
+      "items": [
+        {
+          "slug": "equation-map",
+          "title": "Which equation applies?",
+          "file": "equation-map.md",
+          "wide": true
+        },
+        {
+          "slug": "formulas",
+          "title": "Formula sheet",
+          "file": "formulas.md",
+          "wide": true
+        },
+        {
+          "slug": "concepts",
+          "title": "Key concepts",
+          "file": "concepts.md"
+        },
+        {
+          "slug": "flashcards",
+          "title": "Flashcards",
+          "file": "flashcards.md",
+          "type": "flashcards"
+        }
+      ]
+    },
+    {
+      "title": "Practice",
+      "items": [
+        {
+          "slug": "ps1-incompressible",
+          "title": "Set 1: incompressible flow",
+          "file": "problems/ps1-incompressible.md"
+        },
+        {
+          "slug": "ps2-compressible",
+          "title": "Set 2: compressible flow",
+          "file": "problems/ps2-compressible.md"
+        },
+        {
+          "slug": "ps3-viscous",
+          "title": "Set 3: viscous flow",
+          "file": "problems/ps3-viscous.md"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "items": [
+        {
+          "slug": "sources",
+          "title": "Sources and chapter map",
+          "file": "sources.md"
+        }
+      ]
+    }
+  ]
+}
