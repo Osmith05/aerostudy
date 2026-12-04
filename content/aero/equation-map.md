@@ -1,6 +1,6 @@
 # Which equation applies?
 
-Most aerodynamics errors come from using an equation outside its assumptions. Work down this chart from the flow conditions to the right tool, then check the assumptions table.
+Most aerodynamics errors come from using an equation outside its assumptions. Work down this chart from the flow conditions to the right tool, then check the assumptions table. Symbols are defined on each topic page and collected in [Glossary and symbols](glossary.md).
 
 ## Decision chart
 

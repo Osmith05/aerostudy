@@ -1,6 +1,6 @@
 # Set 2: performance and FQ
 
-Practice problems with made-up numbers. Solutions are hidden. $g = 32.174$ ft/s².
+Practice problems with made-up numbers. Solutions are hidden. $g = 32.174$ ft/s². Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 ## 1. Energy height and $P_s$ from a level acceleration
 

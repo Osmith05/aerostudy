@@ -1,6 +1,6 @@
 # Set 2: compressible flow
 
-Practice problems in the style of Anderson ch. 7–14. Air, $\gamma = 1.4$, $R = 287$ J/(kg·K). Every number was computed from the closed-form relations in `scripts/gasdyn.py` and agrees with Anderson's Appendix A–C tables to the precision shown.
+Practice problems in the style of Anderson ch. 7–14. Air, $\gamma = 1.4$, $R = 287$ J/(kg·K). Every number was computed from the closed-form relations in `scripts/gasdyn.py` and agrees with Anderson's Appendix A–C tables to the precision shown. Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 ## 1. Total conditions
 

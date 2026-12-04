@@ -1,8 +1,10 @@
 # Formula sheet: Aircraft Flight Dynamics
 
-Notation: $s_x = \sin x$, $c_x = \cos x$, $t_x = \tan x$. Body axes $x$ forward, $y$ right, $z$ down. Perturbations $\delta(\cdot)$ about trim $(\cdot)_0$.
+Notation: $s_x = \sin x$, $c_x = \cos x$, $t_x = \tan x$. Body axes $x$ forward, $y$ right, $z$ down. Perturbations $\delta(\cdot)$ about trim $(\cdot)_0$. Every symbol is defined under its section and in [Glossary and symbols](glossary.md).
 
 ## Kinematics
+
+Symbols: $T_{I\to B}$ inertial-to-body transformation matrix; $\phi$, $\theta$, $\psi$ bank, pitch attitude, heading; $p$, $q$, $r$ body roll, pitch, yaw rates; $\vec\omega_{C/A}$ angular velocity of frame C relative to A; $u$, $v$, $w$ body velocity components; $V$ total speed; $\alpha$ angle of attack; $\beta$ sideslip.
 
 | Quantity | Formula |
 |---|---|
@@ -15,6 +17,8 @@ Notation: $s_x = \sin x$, $c_x = \cos x$, $t_x = \tan x$. Body axes $x$ forward,
 | Angle of attack, sideslip | $\alpha = \tan^{-1}(w/u)$, $\;\beta = \sin^{-1}(v/V)$; small perturbation: $\delta\alpha = \delta w/u_0$, $\delta\beta = \delta v/u_0$ |
 
 ## Dynamics
+
+Symbols: $X$, $Y$, $Z$ body-axis forces (aero + propulsive); $m$ mass; $g$ gravity; $\vec M$ = $(L, M, N)$ rolling, pitching, yawing moments; $[I]$ inertia matrix; $I_{xx}$, $I_{yy}$, $I_{zz}$ moments of inertia; $I_{xz}$ product of inertia; $\square$ any state or control variable; $L_\square$, $N_\square$ moment derivatives.
 
 $$
 \dot u = \tfrac{X}{m} + rv - qw - g s_\theta,\qquad
@@ -35,6 +39,8 @@ Lateral inertia-coupled derivatives: $\mathcal L_\square = \dfrac{I_{zz}L_\squar
 
 ## Aero and static stability
 
+Symbols: $C_D$, $C_L$ drag and lift coefficients; $C_{D_0}$ parasite drag coefficient; $k$ induced drag factor; $AR$ aspect ratio; $e$ Oswald factor; $n$ load factor; $W$ weight; $C_{m_\alpha}$ pitch stiffness; $C_{L_\alpha}$ lift-curve slope; $h$, $h_n$ c.g. and neutral point (fraction of MAC); $SM$ static margin; $\delta_e$ elevator deflection; $\bar q$ dynamic pressure; $S$ wing area; other $C_{\square_\square}$ are stability derivatives (coefficient, then the variable it is differentiated by).
+
 | Quantity | Formula |
 |---|---|
 | Drag polar | $C_D = C_{D_0} + kC_L^2$, $\;k = 1/(\pi AR\, e)$ |
@@ -45,6 +51,8 @@ Lateral inertia-coupled derivatives: $\mathcal L_\square = \dfrac{I_{zz}L_\squar
 | Static stability signs | $C_{X_u}<0$, $C_{m_\alpha}<0$, $C_{m_q}<0$, $C_{n_\beta}>0$, $C_{l_\beta}<0$, $C_{l_p}<0$, $C_{n_r}<0$ |
 
 ## Modes and eigenvalues
+
+Symbols: $\lambda$ eigenvalue with real part $n$ and imaginary part $\omega$; $\omega_n$ natural frequency; $\zeta$ damping ratio; $\omega_d$ damped frequency; $T$ period; $t_{1/2}$ time to half amplitude; $N_{1/2}$ cycles to half; $u_0$ trim speed; $X_u$, $Z_u$, $Z_\alpha$, $M_\alpha$, $M_q$, $M_{\dot\alpha}$ dimensional derivatives; $\lambda_R$, $\tau_R$ roll-mode eigenvalue and time constant; $\mathcal Y_\beta$, $\mathcal L_\square$, $\mathcal N_\square$ inertia-weighted lateral derivatives.
 
 For $\lambda = n \pm i\omega$:
 
@@ -63,6 +71,8 @@ $$
 | Flat Dutch roll | $2\zeta\omega_n \approx -(\mathcal Y_\beta + \mathcal N_r)$, $\;\omega_n^2 \approx \mathcal Y_\beta\mathcal N_r + \mathcal N_\beta$ |
 
 ## Transfer functions and response
+
+Symbols: $G(s)$ transfer function; $s$ Laplace variable; $A$, $B$, $C$, $D$ state-space matrices; $I$ identity; $\mathcal L^{-1}$ inverse Laplace transform; $K$ steady-state gain; $M_p$ peak overshoot; $t_s$ settling time; $\tau_w$ washout time constant; $K_r$ yaw damper gain; $K_{ARI}$ interconnect gain; $\delta_a$, $\delta_r$ aileron and rudder; $K_p$, $K_i$, $K_d$ PID gains.
 
 | Quantity | Formula |
 |---|---|

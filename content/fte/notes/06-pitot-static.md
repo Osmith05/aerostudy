@@ -5,6 +5,21 @@ sources: Lectures 4.0, 4.11 Why Pitot-Static Testing, 4.12 How to do PS Testing;
 
 # Pitot-static calibration
 
+
+## Key terms
+
+Pitot-static system :: the pitot tube (total pressure), static ports (static pressure) and tubing that feed the airspeed indicator, altimeter and air data computer.
+Air data computer (ADC) :: the box that converts pitot and static pressures (and temperature) into altitude, airspeed and Mach.
+Position error :: the difference between the pressure at the static port and true ambient pressure, caused by the airplane's own flow field around the port.
+Instrument error :: error in the gauge or transducer itself, found by bench calibration.
+Lag :: delay in the indicated value because pressure takes time to travel through the tubing.
+Correction ($\Delta$) :: the amount added to a reading to get the better value.
+RVSM :: reduced vertical separation minimum: 1000 ft vertical spacing between FL290 and FL410, allowed only for aircraft with small altimetry errors.
+FL (flight level) :: pressure altitude in hundreds of feet (FL290 = 29,000 ft).
+ASE :: altimetry system error, the total altitude error of the system.
+Ground effect :: the change in aerodynamics close to the ground (less downwash) that would corrupt the calibration.
+Pacer aircraft :: a calibrated aircraft flown in formation to provide reference air data.
+
 ## Why it comes first
 
 - Performance, flying qualities, systems and operational tests all depend on altitude, airspeed, temperature or Mach.
@@ -21,7 +36,7 @@ sources: Lectures 4.0, 4.11 Why Pitot-Static Testing, 4.12 How to do PS Testing;
 | Position error | static port sees local pressure $P_s \ne P_a$ | flight test → $\Delta H_{pc}$, $\Delta V_{pc}$, $\Delta M_{pc}$ |
 | Total pressure error | probe misaligned or in a shock/wake | usually assumed zero subsonic at small AOA |
 
-Static position error usually dominates. It depends on Mach, angle of attack (so weight and load factor) and configuration.
+Static position error usually dominates. It depends on Mach, angle of attack (so weight and load factor, $n$ = lift/weight) and configuration. In the table, $H$ = altitude, $V$ = airspeed, $M$ = Mach number; $P_s$ = pressure sensed at the static port and $P_a$ = true ambient pressure.
 
 ## Terminology ("subscript cluebag")
 
@@ -30,6 +45,7 @@ Corrections ($\Delta$) are always **added** to what you have.
 | Symbol | Meaning |
 |---|---|
 | $P_a$ | actual free-stream ambient pressure |
+| $P_T$ | total pressure sensed by the pitot tube |
 | $P_s$ | pressure sensed at the static source |
 | $\Delta P_p = P_s - P_a$ | static position error |
 | $q_c = P_T - P_a$ | true impact pressure |
@@ -42,13 +58,26 @@ $$
 H_{ic} = H_i + \Delta H_{ic},\qquad H_c = H_{ic} + \Delta H_{pc}
 $$
 
+Where:
++ $H_i$, $H_{ic}$, $H_c$: indicated, instrument-corrected and calibrated (pressure) altitude
++ $\Delta H_{ic}$: instrument correction from lab calibration
++ $\Delta H_{pc}$: position correction from flight test
+
 $$
 V_{ic} = V_i + \Delta V_{ic},\qquad V_c = V_{ic} + \Delta V_{pc}
 $$
 
+Where:
++ $V_i$, $V_{ic}$, $V_c$: indicated, instrument-corrected and calibrated airspeed
++ $\Delta V_{ic}$, $\Delta V_{pc}$: instrument and position corrections to airspeed
+
 $$
 M_c = M_{ic} + \Delta M_{pc}
 $$
+
+Where:
++ $M_{ic}$, $M_c$: instrument-corrected and calibrated Mach number
++ $\Delta M_{pc}$: position correction to Mach
 
 (Strictly $H_c = H_{pc}$ + residual errors.)
 
@@ -57,6 +86,11 @@ Small-error link between static pressure error and altitude error:
 $$
 \Delta H_{pc} \approx \frac{\Delta P_p}{\rho g}
 $$
+
+Where:
++ $\Delta P_p$: static position error, $P_s - P_a$
++ $\rho$: ambient density
++ $g$: gravitational acceleration
 
 with sign such that $P_s > P_a$ (port reads high pressure) makes the altimeter read **low**, so $\Delta H_{pc} > 0$.
 
@@ -84,6 +118,12 @@ $$
 H_c = H_{c,tower} + d\,\frac{T_{std}}{T_{test}}, \qquad d = (\text{grid reading}) \times (\text{ft/div})
 $$
 
+Where:
++ $H_{c,tower}$: pressure altitude of the tower's reference point (ft)
++ $d$: geometric height of the aircraft above that point, read from the grid (ft)
++ $T_{std}$: standard-day temperature at that pressure altitude (absolute)
++ $T_{test}$: measured ambient temperature (absolute)
+
 The temperature ratio converts a geometric height into a pressure-altitude increment. Edwards grid constant: 31.4 ft/div.
 
 Procedure considerations:
@@ -91,7 +131,9 @@ Procedure considerations:
 - Many passes at different speeds, from about $1.3V_S$ up to below sonic.
 - Repeat for each configuration (cruise, approach, landing) and for weight at low speed (transports, because AOA changes).
 - Fly above about one wingspan to stay out of ground effect.
-- Record: aircraft $H_i$, $V_i$, $W$, configuration, $T_i$; tower $H_c$, grid reading, $T$.
+- Record: aircraft $H_i$, $V_i$, weight $W$, configuration, indicated temperature $T_i$; tower $H_c$, grid reading, ambient temperature $T$.
+
+$V_S$ is the stall speed; $1.3V_S$ is a common minimum test speed.
 
 ### GPS (ground-speed) method
 
@@ -103,11 +145,11 @@ Fly constant indicated airspeed and altitude on three (or four) headings; the gr
 
 | Rule | Limit |
 |---|---|
-| Part 23 (ASTM F3229 §4.3.1), Part 25.1325(e) | altitude error ≤ ±30 ft per 100 kt at sea level, over $1.3V_{S0}$–$1.8V_{S1}$ (or $1.23V_{SR0}$–$1.7V_{SR1}$) |
-| RVSM, 14 CFR 91.180 and Part 91 App. G | FL290–FL410: largest absolute ASE < 80 ft; mean ASE + 3σ < 200 ft (group approval) |
+| Part 23 (ASTM F3229 §4.3.1), Part 25.1325(e) ($V_{S0}$ = stall speed in landing configuration, $V_{S1}$ = stall speed in a specified configuration, $V_{SR}$ = reference stall speed) | altitude error ≤ ±30 ft per 100 kt at sea level, over $1.3V_{S0}$–$1.8V_{S1}$ (or $1.23V_{SR0}$–$1.7V_{SR1}$) |
+| RVSM, 14 CFR 91.180 and Part 91 App. G | FL290–FL410: largest absolute ASE < 80 ft; mean ASE + 3σ < 200 ft, where σ is the standard deviation of ASE across the fleet (group approval) |
 
 Check the current regulation text before using these; the lecture marks them as illustrative.
 
 ## Data products
 
-Position-error curves: $\Delta V_{pc}$ and $\Delta H_{pc}$ versus $V_{ic}$, one line per altitude, for each configuration (example in lecture: T-38A cruise configuration, flight-test data basis). Static-source error is often reduced to $\Delta P_p/q_{c_{ic}}$ versus $M_{ic}$, which collapses altitudes onto one curve.
+Position-error curves: $\Delta V_{pc}$ and $\Delta H_{pc}$ versus $V_{ic}$, one line per altitude, for each configuration (example in lecture: T-38A cruise configuration, flight-test data basis). Static-source error is often reduced to the **static position error coefficient** $\Delta P_p/q_{c_{ic}}$ versus $M_{ic}$, which collapses altitudes onto one curve.

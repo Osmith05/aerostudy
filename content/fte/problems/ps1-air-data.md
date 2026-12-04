@@ -1,6 +1,6 @@
 # Set 1: atmosphere and air data
 
-Practice problems using the pitot-statics cluebag equations. Numbers are made up for review; solutions are hidden.
+Practice problems using the pitot-statics cluebag equations. Numbers are made up for review; solutions are hidden. Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 Constants: $P_{SL} = 2116.2$ lb/ft², $\rho_{SL} = 0.0023769$ slug/ft³, $T_{SL} = 288.15$ K, $a_{SL} = 1116.4$ ft/s, 1 kt = 1.689 ft/s.
 

@@ -210,6 +210,14 @@ dl.terms { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1.
 dl.terms dt { color: var(--text-strong); font-weight: 600; }
 dl.terms dd { margin: 0; color: var(--text); }
 
+/* "Where:" symbol lists under equations */
+.where-block { margin: -.4rem 0 1rem; padding: .35rem 0 .35rem .9rem; border-left: 2px solid var(--line); font-size: .92rem; }
+.where-label { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; margin-bottom: .15rem; }
+dl.where { display: grid; grid-template-columns: max-content 1fr; gap: .1rem 1rem; margin: 0; }
+dl.where dt { color: var(--text-strong); font-weight: 400; text-align: right; }
+dl.where dd { margin: 0; color: var(--text); }
+dl.where dd.where-note { grid-column: 1 / -1; color: var(--muted); }
+
 /* problem solutions */
 details { margin: .8rem 0 1.4rem; border-top: 1px dashed var(--line); padding-top: .4rem; }
 details > summary { cursor: pointer; color: var(--accent); font-size: .9rem; font-weight: 600; list-style: none; }
@@ -299,3 +307,7 @@ details[open] { padding-bottom: .3rem; }
 
 /* keep math symbols intact inside uppercase table headers */
 th .katex { text-transform: none; letter-spacing: 0; font-size: 1.15em; }
+
+/* glossary page: source links after each term */
+.gloss-src { display: block; color: var(--muted); font-size: .82rem; margin-top: .1rem; }
+.gloss-src a { color: var(--muted); }

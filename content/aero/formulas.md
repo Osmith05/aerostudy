@@ -2,9 +2,11 @@
 
 Equation numbers are Anderson, *Fundamentals of Aerodynamics*, 6th ed. Air: $\gamma = 1.4$, $R = 287$ J/(kg·K) $= 1716$ ft·lb/(slug·°R), $c_p = 1005$ J/(kg·K), $Pr = 0.71$. Sea level: $\rho = 1.225$ kg/m³, $p = 101{,}325$ Pa, $T = 288.15$ K, $\mu = 1.789\times10^{-5}$ kg/(m·s), $a = 340.3$ m/s. Angles in **radians** in every theory formula.
 
-See [Which equation applies?](equation-map.md) for the assumptions behind each.
+See [Which equation applies?](equation-map.md) for the assumptions behind each. Every symbol is defined under its section below and in [Glossary and symbols](glossary.md). Subscript $\infty$ = freestream (far upstream), subscript $0$ = total (stagnation) value, superscript $*$ = value where $M = 1$.
 
 ## Fundamentals
+
+Symbols: $L$, $D$ lift and drag (N); $N$, $A$ normal and axial force (N); $\alpha$ angle of attack; $C_L$, $C_p$, $c_f$ lift, pressure and skin-friction coefficients; $q_\infty$ dynamic pressure (Pa); $\rho$ density (kg/m³); $V$ speed (m/s); $S$ reference area (m²); $p$ static pressure (Pa); $\tau_w$ wall shear stress (Pa); $x_{cp}$ center of pressure; $M'_{LE}$ moment per span about the leading edge; $L'$ lift per span; $M$ Mach number; $a$ speed of sound; $Re$ Reynolds number; $c$ chord; $\mu$ viscosity; $g$ gravity; $h$ height of liquid column.
 
 | Quantity | Formula |
 |---|---|
@@ -15,6 +17,8 @@ See [Which equation applies?](equation-map.md) for the assumptions behind each.
 | Hydrostatics | $dp = -\rho g\,dy$; manometer $\Delta p = \rho_{liq}g\Delta h$ |
 
 ## Governing equations
+
+Symbols: $t$ time (s); $\mathbf V$ velocity vector, components $u$, $v$ (m/s); $\nabla$ gradient operator; $\mathbf f$ body force per unit mass; $h$ enthalpy (J/kg), $h_0$ total enthalpy; $\boldsymbol\xi$ vorticity (1/s); $\Gamma$ circulation (m²/s); $d\mathbf s$ element of a closed curve; $\psi$ stream function; $\phi$ velocity potential.
 
 | Law | Differential form |
 |---|---|
@@ -28,6 +32,8 @@ See [Which equation applies?](equation-map.md) for the assumptions behind each.
 | Velocity potential | $\mathbf V = \nabla\phi$ |
 
 ## Incompressible inviscid
+
+Symbols: $p_0$ total pressure (Pa); subscripts 1, 2 = two stations; $A$ duct area (m²); $\Lambda$ source strength (m²/s); $r$, $\theta$ polar coordinates; $V_r$, $V_\theta$ radial and tangential velocity; $L'$ lift per unit span (N/m).
 
 | Quantity | Formula |
 |---|---|
@@ -43,6 +49,8 @@ See [Which equation applies?](equation-map.md) for the assumptions behind each.
 | Kutta-Joukowski | $L' = \rho_\infty V_\infty\Gamma$ |
 
 ## Airfoils and wings
+
+Symbols: $c_l$, $c_{m,c/4}$ section lift and quarter-chord moment coefficients; $\alpha_{L=0}$ zero-lift angle; $z(x)$ camber line height; $\theta_0$ transformed chord coordinate; $A_n$ Fourier coefficients; $x_{ac}$, $\bar x_{ac}$ aerodynamic center (distance, fraction of chord); $m_0$, $a_0$ slopes of $c_{m,c/4}$ and $c_l$ vs $\alpha$; $\alpha_i$ induced angle; $AR$ aspect ratio; $C_{D,i}$ induced drag coefficient; $e$ span (or Oswald) efficiency; $\delta$, $\tau$ planform correction factors; $a$ finite-wing lift slope; $C_{D,0}$ parasite drag coefficient; $\mathbf r$ vector from filament to point; $d\mathbf l$ filament element; $h$ distance from the filament.
 
 | Quantity | Formula |
 |---|---|
@@ -60,6 +68,8 @@ See [Which equation applies?](equation-map.md) for the assumptions behind each.
 
 ## Thermodynamics and isentropic flow
 
+Symbols: $R$ gas constant; $T$ temperature (K); $c_p$, $c_v$ specific heats; $\gamma$ ratio of specific heats; $s$ entropy (J/(kg·K)); $T_0$, $p_0$, $\rho_0$ total temperature, pressure, density; $M$ local Mach number.
+
 | Quantity | Formula |
 |---|---|
 | State, energies | $p = \rho RT$, $\;h = c_pT$, $\;c_p = \dfrac{\gamma R}{\gamma - 1}$, $\;c_v = \dfrac{R}{\gamma - 1}$ |
@@ -73,6 +83,8 @@ See [Which equation applies?](equation-map.md) for the assumptions behind each.
 | Subsonic pitot | $M^2 = \dfrac{2}{\gamma - 1}\left[\left(\dfrac{p_0}{p}\right)^{(\gamma-1)/\gamma} - 1\right]$ |
 
 ## Shocks and expansions
+
+Symbols: subscripts 1, 2 = upstream and downstream of the wave; $u$ velocity normal to a normal shock; $\mu$ Mach angle; $\beta$ shock wave angle; $\theta$ flow deflection angle; $M_n$ Mach number component normal to the shock; $\nu$ Prandtl-Meyer function.
 
 | Quantity | Formula |
 |---|---|
@@ -90,6 +102,8 @@ See [Which equation applies?](equation-map.md) for the assumptions behind each.
 
 ## Ducts and nozzles
 
+Symbols: $A$ local area; $A^*$ sonic throat area; $u$ axial speed; $\dot m$ mass flow (kg/s); $A_{t,1}$, $A_{t,2}$ first and second throat areas.
+
 | Quantity | Formula |
 |---|---|
 | Area-velocity | $\dfrac{dA}{A} = (M^2 - 1)\dfrac{du}{u}$ |
@@ -98,6 +112,8 @@ See [Which equation applies?](equation-map.md) for the assumptions behind each.
 | Second throat | $A_{t,2}/A_{t,1} \approx p_{0,1}/p_{0,2}$ |
 
 ## Compressible airfoils
+
+Symbols: $\hat\phi$ perturbation potential (subscripts $x$, $y$ = partial derivatives); $\hat u$ perturbation velocity in $x$; $C_{p,0}$ incompressible $C_p$; $C_{p,cr}$ critical pressure coefficient; $\theta$ local surface angle to the flow; $g_c$, $g_t$ camber and thickness drag factors; $K_\pm$ characteristic invariants; $C_\pm$ characteristic lines; $C_{p,max}$ stagnation pressure coefficient behind a normal shock.
 
 | Quantity | Formula |
 |---|---|
@@ -114,6 +130,8 @@ See [Which equation applies?](equation-map.md) for the assumptions behind each.
 | Newtonian flat plate | $c_l = 2\sin^2\alpha\cos\alpha$, $\;c_d = 2\sin^3\alpha$ |
 
 ## Viscous flow
+
+Symbols: $\tau$ shear stress; $\dot q$ heat flux (W/m²); $k$ thermal conductivity; $\mu_0$, $T_0$ Sutherland reference values; $Pr$ Prandtl number; $u_e$ edge (or moving plate) speed; $D$ plate gap; $y$ distance from wall; $r$ recovery factor; $T_{aw}$ adiabatic wall temperature; $T_e$ edge temperature; $C_H$ Stanton number; $\delta$, $\delta^*$, $\theta$ boundary-layer, displacement and momentum thickness; $Re_x$, $Re_c$ Reynolds numbers based on $x$ and on plate length $c$; $C_f$ total skin friction coefficient; $T^*$ reference temperature; $M_e$ edge Mach number; $T_w$ wall temperature; $Re_{x,cr}$ transition Reynolds number.
 
 | Quantity | Formula |
 |---|---|

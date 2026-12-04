@@ -8,7 +8,22 @@ sources: Lecture 7.0 Overview of FQ Testing; FQ and HQ Simulator Lab Guides; Gre
 > [!TODO]
 > The lat-dir FQ and HQ/Cooper-Harper lectures (syllabus weeks of 1 Apr – 13 Apr) are not in the Lectures folder. This page holds the structure and the parts covered elsewhere; fill in from Gregory & Liu ch. 15 and the simulator lab guides.
 
+
+## Key terms
+
+Sideslip :: $\beta$, the angle between the airplane's nose and the relative wind in the horizontal plane; nonzero when the airplane flies slightly sideways.
+Directional stability :: tendency of the nose to swing back into the relative wind after a sideslip (weathervane effect).
+Dihedral effect :: tendency of the airplane to roll away from a sideslip (raise the wing that the wind hits first).
+Side force :: the aerodynamic force perpendicular to the plane of symmetry.
+Dutch roll :: a coupled, oscillating yaw-and-roll mode.
+Roll mode :: the fast, non-oscillating response of roll rate to aileron.
+Spiral mode :: a slow, non-oscillating mode where bank angle slowly grows or decays.
+Time to double :: time for the amplitude of an unstable motion to double.
+Handling qualities level :: MIL-STD-1797 grouping of ratings: Level 1 satisfactory, Level 2 acceptable with more workload, Level 3 controllable but degraded.
+
 ## Lateral-directional static stability
+
+Each derivative is the change of a moment or force coefficient with sideslip angle $\beta$: $C_n$ = yawing moment, $C_l$ = rolling moment, $C_Y$ = side force coefficient.
 
 | Derivative | Want | Flight test indication |
 |---|---|---|
@@ -20,7 +35,7 @@ sources: Lecture 7.0 Overview of FQ Testing; FQ and HQ Simulator Lab Guides; Gre
 
 1. Trim wings level at the test condition.
 2. Apply rudder to build sideslip in steps; use aileron to hold heading (wings bank slightly into the low wing).
-3. At each step record $\beta$, $\delta_r$, $\delta_a$, $\phi$, pedal and wheel forces.
+3. At each step record sideslip $\beta$, rudder deflection $\delta_r$, aileron deflection $\delta_a$, bank angle $\phi$, pedal and wheel forces.
 4. Plot $\delta_r$ vs $\beta$ (directional), $\delta_a$ vs $\beta$ (dihedral effect), $\phi$ vs $\beta$ (side force).
 
 Variants: stabilized points; slowly varying SHSS (continuous slow sweep); abrupt release from SHSS (excites Dutch roll and shows the return tendency).

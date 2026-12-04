@@ -1,6 +1,6 @@
 # Set 2: modes and response
 
-Practice problems built on the course handouts and class-note examples. Solutions are hidden.
+Practice problems built on the course handouts and class-note examples. Solutions are hidden. Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 ## 1. 747 mode characteristics
 

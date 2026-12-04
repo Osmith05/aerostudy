@@ -208,6 +208,44 @@
       p.replaceWith(dl);
     });
 
+    // "Where:" paragraph followed by a list of "$sym$: meaning" items -> symbol table
+    el.querySelectorAll("p").forEach((p) => {
+      if (p.textContent.trim() !== "Where:") return;
+      const ul = p.nextElementSibling;
+      if (!ul || ul.tagName !== "UL") return;
+      const dl = document.createElement("dl");
+      dl.className = "where";
+      for (const li of ul.children) {
+        const sym = document.createElement("dt");
+        const def = document.createElement("dd");
+        let split = false;
+        // loose list items wrap their content in <p>
+        const src = li.children.length === 1 && li.firstElementChild.tagName === "P" ? li.firstElementChild : li;
+        for (const node of Array.from(src.childNodes)) {
+          if (!split && node.nodeType === Node.TEXT_NODE && node.textContent.includes(":")) {
+            const i = node.textContent.indexOf(":");
+            sym.append(node.textContent.slice(0, i));
+            def.append(node.textContent.slice(i + 1).replace(/^\s+/, ""));
+            split = true;
+          } else (split ? def : sym).append(node);
+        }
+        if (!split) {
+          // a note with no "symbol:" prefix spans both columns
+          def.append(...sym.childNodes);
+          def.className = "where-note";
+          dl.append(def);
+        } else dl.append(sym, def);
+      }
+      const label = document.createElement("div");
+      label.className = "where-label";
+      label.textContent = "Where";
+      const wrap = document.createElement("div");
+      wrap.className = "where-block";
+      wrap.append(label, dl);
+      p.replaceWith(wrap);
+      ul.remove();
+    });
+
     // heading ids
     const used = new Set();
     el.querySelectorAll("h2, h3").forEach((h) => {

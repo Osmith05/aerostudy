@@ -7,11 +7,30 @@ sources: Anderson 6e ch. 9 (9.2–9.7, 9.12 summary)
 
 In 2D supersonic flow, turning the flow **into itself** (compression corner, wedge) produces an oblique shock; turning it **away from itself** (expansion corner) produces a fan of Mach waves, the Prandtl-Meyer expansion.
 
+
+## Key terms
+
+Oblique shock :: a shock inclined at an angle $\beta$ to the oncoming flow, formed when supersonic flow is turned into itself (e.g. by a wedge).
+Wave angle :: $\beta$, the angle between the oncoming flow direction and the shock.
+Deflection angle :: $\theta$, the angle through which the flow is turned (for a wedge, the wedge half-angle).
+Mach wave :: an infinitely weak wave in supersonic flow, inclined at the Mach angle $\mu$.
+Compression corner :: a wall that turns into the flow, producing an oblique shock.
+Expansion corner :: a wall that turns away from the flow, producing an expansion fan.
+Expansion fan :: a fan-shaped region of Mach waves through which supersonic flow turns and speeds up smoothly.
+Weak / strong shock :: the two possible shock angles for a given $M_1$ and $\theta$; the weak one is smaller and leaves the flow usually supersonic.
+Detached (bow) shock :: a curved shock standing off the nose of a blunt body or a wedge steeper than $\theta_{max}$.
+Wave drag :: drag caused by the pressure distribution of shocks and expansions on a body in supersonic flow.
+Slip line :: a line across which velocity magnitude and temperature differ but pressure and flow direction match.
+
 ## Mach waves
 
 $$
 \mu = \sin^{-1}\frac{1}{M} \qquad (9.1)
 $$
+
+Where:
++ $\mu$: Mach angle, between the flow direction and the Mach wave
++ $M$: local Mach number ($M \ge 1$)
 
 Means :: An infinitesimal disturbance in supersonic flow spreads only inside a cone (2D: wedge) of half-angle $\mu$ trailing behind it. $M = 1$: $\mu = 90^\circ$; $M = 2$: $30^\circ$.
 Apply :: Limits of oblique-shock angles: a shock is always steeper than the Mach angle, $\mu < \beta \le 90^\circ$.
@@ -26,15 +45,28 @@ M_{n,2} = \text{(normal-shock } M_2 \text{ of } M_{n,1}),\qquad
 M_2 = \frac{M_{n,2}}{\sin(\beta - \theta)}
 $$
 
+Where:
++ $M_1$, $M_2$: Mach numbers ahead of and behind the shock
++ $\beta$: wave (shock) angle measured from the upstream flow direction
++ $\theta$: flow deflection angle (wedge half-angle)
++ $M_{n,1}$, $M_{n,2}$: components of $M_1$, $M_2$ normal to the shock
+
 $$
 \frac{p_2}{p_1} = 1 + \frac{2\gamma}{\gamma+1}(M_{n,1}^2 - 1),\quad\text{etc.}
 $$
+
+Where:
++ $p_1$, $p_2$: static pressure ahead of and behind the shock (Pa)
++ $\gamma$: ratio of specific heats
 
 ### $\theta$-$\beta$-$M$ relation
 
 $$
 \tan\theta = 2\cot\beta\,\frac{M_1^2\sin^2\beta - 1}{M_1^2(\gamma + \cos2\beta) + 2} \qquad (9.23)
 $$
+
+Where:
++ $\theta_{max}$: largest deflection angle that allows an attached straight shock at a given $M_1$
 
 Assumes :: Steady, inviscid, 2D (planar) flow, straight attached shock, calorically perfect gas.
 Means :: For a given upstream Mach number and deflection angle $\theta$ there are two shock angles: **weak** (small $\beta$, usually $M_2 > 1$) and **strong** (large $\beta$, $M_2 < 1$). Nature picks the weak one for wedges and corners in external flow unless downstream pressure forces the strong one. Above $\theta_{max}(M_1)$ no straight attached shock exists: the shock **detaches** and becomes a curved bow shock.
@@ -75,9 +107,17 @@ $$
 \theta = \nu(M_2) - \nu(M_1) \qquad (9.43)
 $$
 
+Where:
++ $\theta$: angle the flow turns through the fan (rad or deg)
++ $\nu(M)$: Prandtl-Meyer function, defined in (9.42)
++ $M_1$, $M_2$: Mach numbers before and after the fan
+
 $$
 \nu(M) = \sqrt{\frac{\gamma+1}{\gamma-1}}\tan^{-1}\sqrt{\frac{\gamma-1}{\gamma+1}(M^2 - 1)} - \tan^{-1}\sqrt{M^2 - 1} \qquad (9.42)
 $$
+
+Where:
++ $\nu$: Prandtl-Meyer function, the angle needed to expand isentropically from $M = 1$ to $M$
 
 Assumes :: Steady, inviscid, 2D supersonic flow turning away from itself around a corner. The expansion fan is a continuous series of Mach waves, so the flow is **isentropic**.
 Means :: The turning angle fixes how much the Mach number rises. $p_0$, $T_0$ constant through the fan, so the isentropic relations give $p$, $T$, $\rho$.
@@ -89,11 +129,11 @@ $\nu(1.5) = 11.91^\circ$, $\nu(2) = 26.38^\circ$, $\nu(3) = 49.76^\circ$.
 
 Supersonic airfoils made of straight segments: compute each surface pressure exactly by stepping along the surface with an oblique shock at every compression corner and a Prandtl-Meyer fan at every expansion corner. Then integrate pressures for $c_l$, $c_d$.
 
-Example (worked in [Set 2](../problems/ps2-compressible.md)): flat plate at $\alpha = 5^\circ$ in $M_\infty = 2$. Lower surface: oblique shock with $\theta = 5^\circ$. Upper surface: expansion through $5^\circ$. Exact $c_l = 0.202$, $c_d = 0.0177$, close to linear theory ([supersonic page](12-supersonic-hypersonic.md)).
+Example (worked in [Set 2](../problems/ps2-compressible.md)): flat plate at $\alpha = 5^\circ$ in $M_\infty = 2$. Lower surface: oblique shock with $\theta = 5^\circ$. Upper surface: expansion through $5^\circ$. Exact $c_l = 0.202$, $c_d = 0.0177$ (section lift and wave drag coefficients), close to linear theory ([supersonic page](12-supersonic-hypersonic.md)).
 
 > [!KEY]
 > In inviscid supersonic flow a lifting body has **wave drag** even with no shocks on its upper surface: the pressure behind the inclined surfaces has a component in the drag direction. d'Alembert's paradox does not hold above $M = 1$.
 
 ## Shock-wave/boundary-layer interaction
 
-A shock hitting a boundary layer imposes a sharp adverse pressure gradient; the subsonic part of the boundary layer feeds pressure upstream, the layer thickens or separates, and a lambda-shaped shock pattern forms. Causes higher heating and loads at reattachment, and drag rise. Not captured by inviscid theory.
+A shock hitting a boundary layer imposes a sharp adverse pressure gradient; the subsonic part of the boundary layer feeds pressure upstream, the layer thickens or separates, and a lambda-shaped shock pattern forms. Causes higher heating and loads at reattachment, and drag rise. Not captured by inviscid theory. **Reattachment** is where separated flow comes back onto the surface.

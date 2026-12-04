@@ -1,6 +1,6 @@
 # Set 1: incompressible flow
 
-Practice problems in the style of Anderson ch. 1–5. Numbers were checked with `scripts/gasdyn.py`-style calculations; solutions are hidden. Sea level: $\rho = 1.225$ kg/m³, $\mu = 1.789\times10^{-5}$ kg/(m·s).
+Practice problems in the style of Anderson ch. 1–5. Numbers were checked with `scripts/gasdyn.py`-style calculations; solutions are hidden. Sea level: $\rho = 1.225$ kg/m³, $\mu = 1.789\times10^{-5}$ kg/(m·s). Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 ## 1. Low-speed pitot tube
 

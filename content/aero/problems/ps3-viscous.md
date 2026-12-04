@@ -1,6 +1,6 @@
 # Set 3: viscous flow
 
-Practice problems in the style of Anderson ch. 15–19. Sea-level air: $\rho = 1.225$ kg/m³, $\mu = 1.789\times10^{-5}$ kg/(m·s), $Pr = 0.71$.
+Practice problems in the style of Anderson ch. 15–19. Sea-level air: $\rho = 1.225$ kg/m³, $\mu = 1.789\times10^{-5}$ kg/(m·s), $Pr = 0.71$. Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 ## 1. Laminar boundary layer
 

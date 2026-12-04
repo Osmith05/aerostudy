@@ -12,9 +12,23 @@ flowchart LR
   A["a: freestream<br/>M, p_a, T_a"] --> D["diffuser<br/>a → 2"] --> B["burner<br/>2 → 4, add fuel"] --> N["nozzle<br/>4 → e"]
 ```
 
+
+## Key terms
+
+Ramjet :: an airbreathing engine with no compressor or turbine; it compresses air only by slowing it in the inlet.
+Ram compression :: pressure rise from decelerating the incoming air.
+Diffuser (inlet) :: the duct that slows the incoming air and raises its pressure.
+Burner (combustor) :: where fuel is injected and burned.
+Scramjet :: supersonic-combustion ramjet; the air stays supersonic through the burner.
+Static thrust :: thrust at zero flight speed.
+Brayton cycle :: the ideal gas-turbine cycle: isentropic compression, constant-pressure heat addition, isentropic expansion, constant-pressure heat rejection.
+Stagnation-pressure ratio :: $r = p_{0,out}/p_{0,in}$ for a component; 1 means no loss.
+
 ## Ideal ramjet
 
-Idealizations: isentropic diffuser and nozzle, burner at constant stagnation pressure ($p_{04} = p_{02} = p_{0a}$), complete expansion ($p_e = p_a$), constant $\gamma$ and $c_p$.
+Stations: $a$ = freestream, 2 = diffuser exit / burner inlet, 4 = burner exit / nozzle inlet, $e$ = nozzle exit. A leading 0 in a subscript means stagnation value ($p_{04}$ = stagnation pressure at station 4). $M$ = flight Mach number, $p_a$, $T_a$ = ambient pressure and temperature.
+
+Idealizations: isentropic diffuser and nozzle, burner at constant stagnation pressure ($p_{04} = p_{02} = p_{0a}$), complete expansion ($p_e = p_a$), constant $\gamma$ (ratio of specific heats) and $c_p$ (specific heat at constant pressure).
 
 Because $p_{0e} = p_{0a}$ and $p_e = p_a$, the exit Mach number equals the flight Mach number ($M_e = M$). Then:
 
@@ -22,6 +36,13 @@ $$
 \frac{u_e}{u} = \frac{a_e}{a_a} = \sqrt{\frac{T_e}{T_a}} = \sqrt{\frac{T_{04}}{T_{0a}}}
 \qquad\Rightarrow\qquad u_e = \sqrt{\frac{T_{04}}{T_{0a}}}\,u \qquad (5.24)
 $$
+
+Where:
++ $u$: flight speed (m/s); $u_e$: exhaust speed (m/s)
++ $a_a$, $a_e$: speed of sound in the freestream and at the exit (m/s)
++ $T_e$: exit static temperature (K)
++ $T_{04}$: burner exit stagnation temperature (K)
++ $T_{0a}$: freestream stagnation temperature (K)
 
 Burner energy balance, neglecting fuel inlet enthalpy:
 
@@ -31,11 +52,21 @@ $$
 f = \frac{T_{04}/T_{0a} - 1}{Q_R/(c_pT_{0a}) - T_{04}/T_{0a}} \;\;(5.26)
 $$
 
+Where:
++ $f$: fuel-air ratio
++ $h_{02}$, $h_{04}$: stagnation enthalpy at burner inlet and exit (J/kg)
++ $Q_R$: fuel heating value (J/kg)
++ $c_p$: specific heat at constant pressure (J/(kg·K))
+
 Thrust per unit airflow and fuel consumption:
 
 $$
 \frac{\mathcal F}{\dot m_a} = (1 + f)u_e - u,\qquad \text{TSFC} = \frac{f}{(1 + f)u_e - u}
 $$
+
+Where:
++ $\mathcal F/\dot m_a$: specific thrust, thrust per unit air mass flow (N·s/kg)
++ TSFC: thrust specific fuel consumption (kg/(N·s))
 
 Assumes :: Ideal components as above; the burner exit temperature $T_{04}$ is set by material or stoichiometric limits.
 Means :: Exhaust is faster than flight speed by the square root of the burner temperature ratio. Thrust comes from heating, not from pressure rise by machinery.
@@ -47,6 +78,11 @@ $$
 \eta_{th} = 1 - \frac{T_a}{T_{0a}} = \frac{\frac{\gamma-1}{2}M^2}{1 + \frac{\gamma-1}{2}M^2},\qquad
 \eta_p = \frac{2}{1 + \sqrt{T_{04}/T_{0a}}}
 $$
+
+Where:
++ $\eta_{th}$: thermal efficiency
++ $\eta_p$: propulsive efficiency
++ $\gamma$: ratio of specific heats
 
 The thermal efficiency is that of an ideal Brayton cycle whose pressure ratio is the ram pressure ratio $p_{0a}/p_a$: zero at $M = 0$, 0.44 at $M = 2$, 0.64 at $M = 3$.
 
@@ -66,11 +102,19 @@ $$
 r_d = \frac{p_{02}}{p_{0a}} \;\;(5.29),\qquad r_c = \frac{p_{04}}{p_{02}} \;\;(5.30),\qquad r_n = \frac{p_{0e}}{p_{04}} \;\;(5.31)
 $$
 
+Where:
++ $r_d$, $r_c$, $r_n$: stagnation-pressure ratios of diffuser, combustor and nozzle
++ $p_{0e}$: stagnation pressure at the nozzle exit (Pa)
+
 Exit Mach number with losses ($p_e = p_a$):
 
 $$
 M_e^2 = \frac{2}{\gamma - 1}\left[\left(1 + \frac{\gamma - 1}{2}M^2\right)(r_dr_cr_n)^{(\gamma-1)/\gamma} - 1\right] \qquad (5.32)
 $$
+
+Where:
++ $M_e$: nozzle exit Mach number
++ $M$: flight Mach number
 
 Apply :: Losses lower $M_e$ and therefore $u_e$ (5.33). Supersonic diffusers are the big loss: a normal-shock inlet at $M = 3$ has $r_d \approx 0.33$ ([Aero normal shocks](#/c/aero/normal-shocks)), which is why ramjet inlets use oblique-shock compression.
 

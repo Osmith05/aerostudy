@@ -1,6 +1,6 @@
 # Which equation applies?
 
-Start from what you are analyzing and what you need, then check the assumptions table.
+Start from what you are analyzing and what you need, then check the assumptions table. Symbols are defined on each topic page and collected in [Glossary and symbols](glossary.md).
 
 ## Decision chart
 

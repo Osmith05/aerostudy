@@ -1,6 +1,6 @@
 # Set 2: rockets
 
-Practice problems in the style of Hill & Peterson ch. 10, 11 and 13. Numbers were computed with `scripts/propulsion.py`. $g_0 = 9.807$ m/s².
+Practice problems in the style of Hill & Peterson ch. 10, 11 and 13. Numbers were computed with `scripts/propulsion.py`. $g_0 = 9.807$ m/s². Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 ## 1. Thrust, equivalent velocity and $I_{sp}$
 

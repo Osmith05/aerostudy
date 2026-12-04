@@ -39,6 +39,7 @@ content/
     formulas.md, concepts.md, flashcards.md, sources.md
     problems/*.md
     img/                  local images and plots
+scripts/build_glossary.py builds each course's glossary.md from the Key terms and Where lists
 scripts/make_plots.py     regenerates the FTE and AFD plots
 scripts/make_aero_plots.py  regenerates the Aerodynamics plots
 scripts/gasdyn.py         compressible-flow relations used for aero plots and worked numbers
@@ -77,6 +78,8 @@ python -m http.server 8000
 
 Accent options: `amber`, `teal`, `coral`, `sky`, `lime`, `rose` (defined in `site.css`).
 
+4. After writing notes, run `python3 scripts/build_glossary.py <new-id>` to build the course glossary page.
+
 Nothing in `assets/` needs to change.
 
 ## Writing conventions
@@ -93,11 +96,15 @@ Nothing in `assets/` needs to change.
 | Callout | `> [!NOTE]`, `> [!DEF]`, `> [!KEY]`, `> [!WARN]`, `> [!TODO]` on the first line of a blockquote |
 | Unverified item | `[TODO: what to check]` (listed on each course's **Open TODOs** page) |
 | Term list | lines of `Term :: definition` in one paragraph |
+| Key terms on a topic page | `## Key terms` heading right after the intro, followed by a term list. Define every technical word the page uses, assuming no prior knowledge |
+| Symbols under an equation | a line `Where:` directly after the `$$` block, then a list of `+ $symbol$: meaning (units)` items (the `+` bullet keeps the list separate from any `-` list that follows). Name every symbol the first time it appears on the page |
 | Hidden solution | `<details><summary>Solution</summary>` … `</details>` with blank lines inside |
 | Page metadata | front matter: `status:`, `sources:`, `updated:` |
 | Flashcards | `# Deck`, then `## Question` and answer text below |
 
 Page `status` values: `draft` (written, partly unverified), `stub` (outline only), `reviewed` (checked against sources).
+
+Glossary pages are generated; edit the topic page and rerun `python3 scripts/build_glossary.py`, do not edit `glossary.md` by hand.
 
 ## Regenerate plots
 

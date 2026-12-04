@@ -1,6 +1,6 @@
 # Set 1: airbreathing engines
 
-Practice problems in the style of Hill & Peterson ch. 5. Numbers were computed with `scripts/propulsion.py`. $Q_R = 45$ MJ/kg unless stated.
+Practice problems in the style of Hill & Peterson ch. 5. Numbers were computed with `scripts/propulsion.py`. $Q_R = 45$ MJ/kg unless stated. Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 ## 1. Thrust and the three efficiencies
 

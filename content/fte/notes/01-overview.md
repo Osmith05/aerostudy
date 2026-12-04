@@ -2,6 +2,20 @@
 
 Flight test is the last step of a development effort: it puts the system in real operating conditions to show whether it was built right and does what it is supposed to, before anyone depends on it in a life-or-death situation.
 
+
+## Key terms
+
+Requirement / specification :: a documented statement of what the system must do or how well it must do it. Tests are judged against these.
+Developmental test (DT) :: testing by the developer to find out whether the design works and to reduce technical risk.
+Operational test (OT) :: testing by (or for) the user, in realistic conditions, to find out whether the system does the mission it was bought for.
+Effectiveness / suitability :: whether the system does the job (effective) and whether it can be operated, maintained and supported in service (suitable).
+Flight envelope :: the range of speeds, altitudes, load factors and configurations the aircraft is cleared to fly in. Envelope expansion is testing to extend it.
+Verification / validation (V&V) :: verification checks that the system meets its written specifications; validation checks that it meets the user's real need.
+SIL / HITL :: system integration lab and hardware-in-the-loop testing: ground rigs where real hardware or software runs against a simulation.
+Build-up :: ordering test points from low risk to high risk so each step is predicted from the one before.
+Uncertainty :: the range within which the true value of a measured or computed quantity is expected to lie.
+Model fidelity :: how closely a model or simulation matches real behavior.
+
 ## Questions a flight test answers:
 
 - Does it meet requirements and specifications?

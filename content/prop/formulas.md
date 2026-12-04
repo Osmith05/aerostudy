@@ -1,8 +1,10 @@
 # Formula sheet: Propulsion
 
-Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsion*, 2nd ed. $g_0 = 9.80665$ m/s², $\mathcal R = 8314$ J/(kmol·K), air $R = 287$ J/(kg·K). See [Which equation applies?](equation-map.md) for assumptions.
+Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsion*, 2nd ed. $g_0 = 9.80665$ m/s², $\mathcal R = 8314$ J/(kmol·K), air $R = 287$ J/(kg·K). See [Which equation applies?](equation-map.md) for assumptions. Every symbol is defined under its section and in [Glossary and symbols](glossary.md). A leading 0 in a subscript means stagnation value at that station.
 
 ## Thermodynamics
+
+Symbols: $p$ pressure; $v$ specific volume; $R$ gas constant; $\mathcal R$ universal gas constant; $\mathcal M$ molecular weight; $c_p$, $c_v$ specific heats; $\gamma$ ratio of specific heats; $s$ entropy; $T$ temperature; $T_0$, $p_0$ stagnation temperature and pressure; $M$ Mach number; $X_i$ mole fraction; $p_i$ partial pressure; subscript $m$ mixture; $\Delta H_{RP}$ heat of reaction; $n$ moles; $Q_f$ heat of formation; $K_p$, $K_n$ equilibrium constants; $\alpha$, $\beta$, $\mu$, $\nu$ moles of reactants $A$, $B$ and products $M$, $N$.
 
 | Quantity | Formula |
 |---|---|
@@ -17,6 +19,8 @@ Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsio
 
 ## Airbreathing performance
 
+Symbols: $\mathcal F$ thrust; $\dot m_a$ air mass flow; $f$ fuel-air ratio; $u$ flight speed; $u_e$ exhaust speed; $p_e$, $p_a$ exit and ambient pressure; $A_e$ exit area; subscripts $H$, $C$ hot core and cold bypass; $\eta_p$, $\eta_{th}$, $\eta_o$ propulsive, thermal and overall efficiency; $\dot m_f$ fuel mass flow; $Q_R$ heating value; TSFC thrust specific fuel consumption; $s$ range; $g$ gravity; $L/D$ lift-to-drag ratio; $m_1$, $m_2$ start and end mass.
+
 | Quantity | Formula |
 |---|---|
 | Thrust | $\mathcal F = \dot m_a[(1 + f)u_e - u] + (p_e - p_a)A_e$ |
@@ -30,6 +34,8 @@ Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsio
 
 ## Ramjet
 
+Symbols: stations $a$ freestream, 2 burner inlet, 4 burner exit, $e$ exit; $T_{04}$ burner exit stagnation temperature; $T_{0a}$ freestream stagnation temperature; $r_d$, $r_c$, $r_n$ diffuser, combustor and nozzle stagnation-pressure ratios.
+
 | Quantity | Formula |
 |---|---|
 | Ideal exhaust speed | $u_e = u\sqrt{T_{04}/T_{0a}}$ |
@@ -38,6 +44,8 @@ Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsio
 | Component losses | $r_d = p_{02}/p_{0a}$, $\;r_c = p_{04}/p_{02}$, $\;r_n = p_{0e}/p_{04}$ |
 
 ## Turbojet and turbofan cycle
+
+Symbols: stations 2 compressor (or fan) inlet, 3 compressor exit, 4 turbine inlet, 5 turbine exit, 6 nozzle inlet, 8 fan exit; $\eta_d$, $\eta_c$, $\eta_t$, $\eta_n$, $\eta_f$ diffuser, compressor, turbine, nozzle and fan efficiencies; $\pi_c$, $\pi_f$ compressor and fan pressure ratios; $B$ bypass ratio; $u_{ef}$ fan exhaust speed; $\alpha_{opt}$ best turboprop energy split; $\Delta h$ available enthalpy drop; $\eta_{pr}$, $\eta_g$, $\eta_{pt}$ propeller, gearbox and power-turbine efficiencies; $\delta$, $\theta$ pressure and temperature ratios to sea level; $N$ shaft speed.
 
 | Step | Formula |
 |---|---|
@@ -54,6 +62,8 @@ Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsio
 
 ## Rockets: vehicle
 
+Symbols: $\dot m$ propellant mass flow; $u_{eq}$ equivalent exhaust velocity; $I_{sp}$ specific impulse; $g_0$ standard gravity; $\Delta u$ velocity change; $M_0$, $M_b$ initial and burnout mass; $\theta$ flight path angle from vertical; $t_b$ burn time; $\mathcal D$ drag; $C_D$ drag coefficient; $\rho$ air density; $A_f$ frontal area; $\mathcal R$ mass ratio; $\lambda$ payload ratio; $\varepsilon$ structural coefficient; $M_L$, $M_s$ payload and structural mass; $n$ number of stages; $M_{01}$ total initial mass; $\eta_t$ thruster efficiency; $\mathcal P$ electric power; $\alpha$ power-plant specific mass (kg/W).
+
 | Quantity | Formula |
 |---|---|
 | Thrust | $\mathcal F = \dot mu_e + (p_e - p_a)A_e = \dot mu_{eq}$ |
@@ -67,6 +77,8 @@ Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsio
 
 ## Orbits
 
+Symbols: $\mu$ gravitational parameter; $r$ orbit radius; $a$ semi-major axis; $\tau$ period; $r_1$, $r_2$ initial and final orbit radii; $a_t$ transfer-orbit semi-major axis; $\Delta u_T$ hyperbolic excess speed; $R_E$ Earth radius.
+
 | Quantity | Formula |
 |---|---|
 | Circular, escape | $u_{circ} = \sqrt{\mu/r}$, $\;u_{esc} = \sqrt{2\mu/r}$ |
@@ -77,6 +89,8 @@ Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsio
 | Earth | $\mu = 3.986\times10^{14}$ m³/s², $R_E = 6371$ km |
 
 ## Rockets: thrust chamber
+
+Symbols: subscript 0 chamber, $^*$ throat, $e$ exit, $a$ ambient; $A^*$ throat area; $c^*$ characteristic velocity; $C_F$ thrust coefficient; $\lambda$ divergence factor; $\alpha$ nozzle cone half-angle; $L^*$ characteristic length; $V_c$ chamber volume.
 
 | Quantity | Formula |
 |---|---|
@@ -90,6 +104,8 @@ Equation numbers are Hill & Peterson, *Mechanics and Thermodynamics of Propulsio
 | Characteristic length | $L^* = V_c/A^*$ |
 
 ## Heat transfer and turbomachinery
+
+Symbols: $\dot q$ heat flux; $\dot Q$ heat rate; $h_g$, $h_L$ gas-side and coolant-side film coefficients; $T_{wa}$ adiabatic wall temperature; $T_{wh}$, $T_{wc}$ hot-side and coolant-side wall temperature; $T_L$ coolant temperature; $r$ recovery factor; $T_g$, $T_{0g}$ static and stagnation gas temperature; $A$ areas; $L$ wall thickness; $k_w$ wall conductivity; pump and turbine symbols as on the [turbopumps page](notes/13-turbopumps.md).
 
 | Quantity | Formula |
 |---|---|

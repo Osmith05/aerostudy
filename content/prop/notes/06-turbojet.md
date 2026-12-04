@@ -7,7 +7,23 @@ sources: Hill & Peterson 2e, 5.4 (Eqs. 5.35–5.45, Table 5.1, Figs. 5.19–5.22
 
 A compressor raises pressure before combustion, so the engine works at zero flight speed and has a much better thermal efficiency than a ramjet at low Mach. The turbine drives the compressor; what is left over expands in the nozzle.
 
+
+## Key terms
+
+Turbojet :: a gas turbine where all the air goes through the compressor, burner and turbine, and thrust comes from the hot exhaust jet.
+Compressor :: rotating blades that raise the air's pressure, driven by the turbine.
+Turbine :: rotating blades that extract work from the hot gas to drive the compressor.
+Spool (shaft) :: the shaft connecting compressor and turbine.
+Compressor pressure ratio :: $\pi_c = p_{03}/p_{02}$.
+Turbine inlet temperature :: $T_{04}$, the hottest gas temperature the turbine blades see; limited by materials and cooling.
+Adiabatic (isentropic) efficiency :: actual compared with ideal (isentropic) enthalpy change of a component for the same pressure ratio.
+Afterburner :: a second burner between turbine and nozzle that adds thrust at high fuel cost.
+Variable-area nozzle :: a nozzle whose throat area can change, needed with an afterburner.
+Cooling-air bleed :: compressor air taken off to cool turbine parts.
+
 ## Station numbering
+
+A leading 0 in a subscript means stagnation value ($T_{04}$ = stagnation temperature at station 4); a trailing $s$ means the value for an isentropic process.
 
 | Station | Location |
 |---|---|
@@ -27,7 +43,7 @@ flowchart LR
 
 ## Component efficiencies
 
-Adiabatic (isentropic) efficiencies compare actual and ideal stagnation-enthalpy changes for the same pressure ratio:
+Adiabatic (isentropic) efficiencies compare actual and ideal stagnation-enthalpy changes for the same pressure ratio ($h$ = enthalpy per unit mass; $h_a$, $h_e$ static enthalpy at ambient and at exit; $h_{02s}$ etc. = value reached by an isentropic process to the same pressure):
 
 | Component | Definition | Typical range (book) |
 |---|---|---|
@@ -41,7 +57,7 @@ Means :: Compressors need **more** work than ideal for a given pressure ratio; t
 
 ## Cycle procedure (book's steps 1–7)
 
-Given $M$, $p_a$, $T_a$, compressor pressure ratio $\pi_c = p_{03}/p_{02}$, turbine inlet temperature $T_{04}$:
+Given flight Mach number $M$, ambient pressure $p_a$ and temperature $T_a$, compressor pressure ratio $\pi_c = p_{03}/p_{02}$, turbine inlet temperature $T_{04}$. Subscripts $d$, $c$, $b$, $t$, $n$ on $\gamma$, $c_p$ and $\eta$ mean diffuser, compressor, burner, turbine, nozzle.
 
 **1. Diffuser**
 
@@ -50,6 +66,11 @@ T_{02} = T_a\left(1 + \frac{\gamma_d - 1}{2}M^2\right) \;\;(5.37),\qquad
 p_{02} = p_a\left[1 + \eta_d\left(\frac{T_{02}}{T_a} - 1\right)\right]^{\gamma_d/(\gamma_d-1)} \;\;(5.38)
 $$
 
+Where:
++ $T_{02}$, $p_{02}$: stagnation temperature (K) and pressure (Pa) at the compressor inlet
++ $\gamma_d$: ratio of specific heats in the diffuser
++ $\eta_d$: diffuser efficiency
+
 **2. Compressor**
 
 $$
@@ -57,11 +78,20 @@ p_{03} = \pi_cp_{02} \;\;(5.39),\qquad
 T_{03} = T_{02}\left[1 + \frac{1}{\eta_c}\left(\pi_c^{(\gamma_c-1)/\gamma_c} - 1\right)\right] \;\;(5.40)
 $$
 
+Where:
++ $T_{03}$, $p_{03}$: compressor exit stagnation temperature and pressure
++ $\eta_c$: compressor efficiency
+
 **3. Burner fuel-air ratio**
 
 $$
 f = \frac{T_{04}/T_{03} - 1}{Q_R/(c_pT_{03}) - T_{04}/T_{03}} \qquad (5.41)
 $$
+
+Where:
++ $f$: fuel-air ratio
++ $Q_R$: fuel heating value (J/kg)
++ $c_p$: burner gas specific heat (J/(kg·K))
 
 **4. Turbine inlet pressure**: $p_{04} = p_{03}\,(p_{04}/p_{03})$ (5.42), burner pressure ratio given (often ~0.95; 1 if ideal).
 
@@ -72,9 +102,16 @@ $$
 \quad\Rightarrow\quad T_{05} = T_{04} - (T_{03} - T_{02}) \;\;(5.44)
 $$
 
+Where:
++ $\dot m_t$, $\dot m_c$: mass flow through turbine and compressor (kg/s)
++ $T_{05}$, $p_{05}$: turbine exit stagnation temperature and pressure
+
 $$
 p_{05} = p_{04}\left[1 - \frac{1}{\eta_t}\left(1 - \frac{T_{05}}{T_{04}}\right)\right]^{\gamma_t/(\gamma_t-1)}
 $$
+
+Where:
++ $\eta_t$: turbine efficiency; $\gamma_t$: ratio of specific heats in the turbine
 
 **6. Nozzle inlet**: $T_{06} = T_{05}$, $p_{06} = p_{05}$ (no afterburner).
 
@@ -84,11 +121,21 @@ $$
 u_e = \sqrt{2\eta_nc_{p_n}T_{06}\left[1 - \left(\frac{p_a}{p_{06}}\right)^{(\gamma_n-1)/\gamma_n}\right]} \qquad (5.45)
 $$
 
+Where:
++ $u_e$: exhaust speed (m/s)
++ $\eta_n$: nozzle efficiency; $c_{p_n}$, $\gamma_n$: nozzle gas properties
++ $T_{06}$, $p_{06}$: nozzle inlet stagnation temperature and pressure
+
 **Result**
 
 $$
 \frac{\mathcal F}{\dot m_a} = (1 + f)u_e - u \;\;(5.35),\qquad \text{TSFC} = \frac{f}{(1 + f)u_e - u} \;\;(5.36)
 $$
+
+Where:
++ $\mathcal F/\dot m_a$: specific thrust (N·s/kg)
++ $u$: flight speed (m/s)
++ TSFC: fuel mass flow per unit thrust (kg/(N·s))
 
 Assumes :: Steady, adiabatic components; constant $\gamma$ within each component; $\dot m_tc_{p_t} \approx \dot m_cc_{p_c}$ (fuel addition roughly offsets cooling-air bleed); nozzle expands to ambient.
 Means :: Pressure ratio and turbine inlet temperature are the two design levers. The turbine only has to supply the compressor, so the energy left in the gas after the turbine sets the jet velocity.
@@ -112,4 +159,4 @@ Table 5.1 values used by the book (and the plot): $\eta_d = 0.97$, $\eta_c = 0.8
 
 ## Afterburning
 
-Burning extra fuel between turbine and nozzle raises $T_{06}$ (to ~2000 K or more, not limited by turbine blades) and so $u_e$. Large thrust increase for takeoff and supersonic dash, at a much higher TSFC because the heat is added at low pressure. Needs a variable-area nozzle to pass the larger volume flow without changing the turbine operating point (General Electric F404 example in the book).
+Burning extra fuel between turbine and nozzle raises the nozzle inlet temperature $T_{06}$ (to ~2000 K or more, not limited by turbine blades) and so $u_e$. Large thrust increase for takeoff and supersonic dash, at a much higher TSFC because the heat is added at low pressure. Needs a variable-area nozzle to pass the larger volume flow without changing the turbine operating point (General Electric F404 example in the book).

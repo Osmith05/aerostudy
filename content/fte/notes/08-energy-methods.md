@@ -7,6 +7,24 @@ sources: Lectures 4.4 EM Theory, 4.5 Energy Methods FTTs; Reference Library Ener
 
 Climb, acceleration and turn performance are **non-stabilized** tests: set the throttle and let altitude, speed or load factor change. Cruise, by contrast, stabilizes speed and altitude.
 
+
+## Key terms
+
+Specific energy (energy height) :: $E_s$, total mechanical energy per unit weight; the altitude the airplane could reach by trading all its speed for height.
+Specific excess power :: $P_s$, the rate at which specific energy can be gained; excess power divided by weight.
+Excess power :: power available minus power required, $(F_n - D)V$.
+Sustained :: a condition that can be held indefinitely ($P_s \ge 0$).
+Zoom climb :: trading airspeed for altitude by pulling up, above the sustained ceiling.
+Energy-maneuverability (E-M) :: comparing aircraft by their $P_s$ and turn performance maps.
+Load factor :: $n = L/W$; 1 in level flight, higher in turns and pull-ups.
+Rate of climb (ROC) :: $dH/dt$, vertical speed.
+Tapeline altitude :: true geometric height, as opposed to pressure altitude.
+Standard day :: conditions of the standard atmosphere; test results are corrected to it.
+Turn rate :: $\omega$, how fast the heading changes (rad/s or deg/s).
+Turn radius :: $R$, the radius of the circle flown.
+PA configuration :: power approach: gear and flaps down for landing.
+MIL power :: military power, maximum thrust without afterburner.
+
 ## Specific energy and specific excess power
 
 Total mechanical energy, assuming conservative exchange of potential and kinetic energy:
@@ -16,6 +34,14 @@ E = WH + \frac{1}{2}\frac{W}{g}V^2
 \qquad\Rightarrow\qquad
 E_s = \frac{E}{W} = H + \frac{V^2}{2g}
 $$
+
+Where:
++ $E$: total mechanical energy (ft·lb)
++ $W$: weight (lb)
++ $H$: altitude (ft)
++ $V$: true airspeed (ft/s)
++ $g$: gravitational acceleration (ft/s²)
++ $E_s$: specific energy, energy height (ft)
 
 $E_s$ (energy height) has units of length. Lines of constant $E_s$ in the $H$–$V$ plane are downward-opening parabolas.
 
@@ -28,6 +54,11 @@ Rate of change:
 $$
 P_s = \frac{dE_s}{dt} = \frac{dH}{dt} + \frac{V}{g}\frac{dV}{dt} = \frac{(F_n - D)V}{W} = \frac{P_A - P_R}{W}
 $$
+
+Where:
++ $P_s$: specific excess power (ft/s)
++ $F_n$: net thrust (lb); $D$: drag (lb)
++ $P_A$, $P_R$: power available and power required (ft·lb/s)
 
 | $P_s$ | Airplane can |
 |---|---|
@@ -42,7 +73,7 @@ $P_s$ maps are valid for one configuration, weight, load factor and power settin
 - $P_s = 0$ contour bounds the **sustained** envelope (max sustained altitude and speed).
 - Further limits: stall/buffet, max dynamic pressure (structure, heating), engine limits, pilot physiology, stores limits.
 - Max **attainable** energy state lies outside the sustained envelope; the zoom ceiling is reached by trading speed for altitude along a constant-$E_s$ line.
-- Higher weight or load factor, less thrust, or more drag **shrink** the $P_s$ contours (load factor raises induced drag: $C_L = nW/(\bar qS)$).
+- Higher weight or load factor, less thrust, or more drag **shrink** the $P_s$ contours (load factor raises induced drag: $C_L = nW/(\bar qS)$, with $n$ = load factor, $\bar q$ = dynamic pressure, $S$ = wing area).
 
 ### Climb paths from the map
 
@@ -50,7 +81,7 @@ $P_s$ maps are valid for one configuration, weight, load factor and power settin
 |---|---|---|
 | Max rate of climb | points where constant-altitude lines are tangent to $P_s$ contours | max $dH/dt$ at each altitude |
 | Optimum energy (min time to energy) | points where constant-$E_s$ lines are tangent to $P_s$ contours | min time to reach an energy state |
-| Min fuel | max $P_s/\dot W_f$ (fuel-specific energy) | min fuel to an energy state |
+| Min fuel | max $P_s/\dot W_f$ (fuel-specific energy; $\dot W_f$ = fuel flow) | min fuel to an energy state |
 
 Supersonic airplanes: the optimum-energy path dives through the transonic drag rise (ideally along constant $E_s$), then climbs.
 
@@ -76,6 +107,17 @@ $$
 + \underbrace{\frac{2\,(W_t^2 - W_s^2)}{\pi AR\,e\,\rho V_T S\,W_s}}_{\text{induced drag}}
 $$
 
+Where:
++ subscript $t$ = test conditions; subscript $s$ = standard conditions; subscript $i$ = indicated
++ $T_t$, $T_s$: test and standard ambient temperature (absolute)
++ $\eta$: propeller efficiency
++ $\Delta BHP$: power difference, standard minus test (hp); 550 converts hp to ft·lb/s
++ $W_t$, $W_s$: test and standard weight (lb)
++ $V_T$: true airspeed (ft/s)
++ $\Delta V_T/\Delta t$: change in true airspeed over the timed band
++ $dV_w/dH$: wind gradient, change of wind speed along the flight path with altitude
++ $AR$, $e$, $S$: aspect ratio, Oswald factor, wing area; $\rho$: air density
+
 [TODO: check the exact form and grouping of the standardized-ROC expression on lecture 4.5 slide; the version above is a reconstruction from the extracted text]
 
 | Correction | Reason |
@@ -91,11 +133,16 @@ Pros: easy to fly, direct ROC, hand-held data OK, accurate for low-performance a
 
 ## FTT: level acceleration
 
-Constant altitude, configuration, throttle and load factor (not necessarily 1 g). Measure $V(t)$:
+Constant altitude, configuration, throttle and load factor (not necessarily 1 g). Measure true airspeed against time, $V(t)$, and differentiate ($dV/dt$ = acceleration along the flight path):
 
 $$
 P_s = \frac{V}{g}\frac{dV}{dt}
 $$
+
+Where:
++ $V$: true airspeed (ft/s)
++ $dV/dt$: measured acceleration along the flight path (ft/s²)
++ $g$: gravitational acceleration (ft/s²)
 
 1. Stabilize at a slow speed, on altitude.
 2. Apply the test power setting; hold altitude.
@@ -113,6 +160,12 @@ Lecture example: T-38A at MIL power, 25,000 ft: level accel within ±100 ft/min 
 $$
 \omega = \frac{g\sqrt{n^2 - 1}}{V},\qquad R = \frac{V^2}{g\sqrt{n^2 - 1}},\qquad n = \sqrt{\left(\frac{\omega V}{g}\right)^2 + 1}
 $$
+
+Where:
++ $\omega$: turn rate (rad/s)
++ $R$: turn radius (ft)
++ $n$: load factor
++ $V$: true airspeed (ft/s)
 
 | FTT | How | Gives |
 |---|---|---|

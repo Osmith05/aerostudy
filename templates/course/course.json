@@ -17,6 +17,7 @@
       "items": [
         { "slug": "formulas", "title": "Formula sheet", "file": "formulas.md", "wide": true },
         { "slug": "concepts", "title": "Key concepts", "file": "concepts.md" },
+        { "slug": "glossary", "title": "Glossary and symbols", "file": "glossary.md", "wide": true },
         { "slug": "flashcards", "title": "Flashcards", "file": "flashcards.md", "type": "flashcards" }
       ]
     },

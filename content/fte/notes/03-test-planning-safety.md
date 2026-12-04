@@ -1,5 +1,18 @@
 # Test planning and safety
 
+
+## Key terms
+
+Test card :: a one-page, step-by-step procedure for a block of test points, used in the cockpit and control room during the flight.
+Test point :: one specific set of conditions (altitude, speed, configuration, maneuver) at which data are taken.
+Flight test technique (FTT) :: a standard maneuver or procedure used to collect a particular kind of data (e.g. level acceleration, steady heading sideslip).
+Configuration :: the aircraft's physical setup: flaps, gear, stores, software load, c.g.
+Conformity :: confirmation that the test article is built and configured as the documents say.
+Safety of flight :: the engineering clearance that the aircraft is safe to fly in the test configuration.
+Exit criteria :: conditions that must be met to call a test phase complete.
+Mishap :: an unplanned event causing injury, death or damage.
+Go/no-go :: the decision whether to continue to the next test point, based on criteria set before the flight.
+
 ## Test implementation process
 
 ```mermaid

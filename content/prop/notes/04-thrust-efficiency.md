@@ -5,6 +5,24 @@ sources: Hill & Peterson 2e, 5.1–5.2 (Eqs. 5.1–5.22)
 
 # Thrust, efficiencies and range
 
+
+## Key terms
+
+Thrust :: the net propulsive force, $\mathcal F$ (N).
+Ram drag :: $\dot m_a u$, the momentum of the air the engine takes in; subtracted from gross thrust.
+Gross thrust :: momentum of the exhaust plus the exit pressure term.
+Capture area :: $A_i$, the cross-section of the freestream tube that enters the engine.
+Ideally expanded nozzle :: exit pressure equals ambient pressure, $p_e = p_a$.
+Specific thrust :: thrust per unit air mass flow, $\mathcal F/\dot m_a$ (N·s/kg).
+Propulsive efficiency :: fraction of the kinetic energy added to the stream that becomes thrust power.
+Thermal efficiency :: fraction of fuel energy that becomes stream kinetic energy (or shaft power).
+Overall efficiency :: thrust power divided by fuel energy rate; product of propulsive and thermal efficiency.
+Thrust power :: $\mathcal F u$, thrust times flight speed (W).
+TSFC :: thrust specific fuel consumption, fuel mass flow per unit thrust.
+BSFC :: brake specific fuel consumption, fuel mass flow per unit shaft power.
+Bypass (turbofan) :: an engine where part of the air (cold stream) goes around the core through a fan only.
+Lift-to-drag ratio :: $L/D$, aerodynamic efficiency of the airplane.
+
 ## Thrust equation
 
 Control volume around an engine: air enters at flight speed $u$ through capture area $A_i$; exhaust leaves at $u_e$, pressure $p_e$ through area $A_e$; ambient pressure $p_a$ elsewhere. The momentum equation gives:
@@ -12,6 +30,15 @@ Control volume around an engine: air enters at flight speed $u$ through capture 
 $$
 \mathcal F = \dot m_a\left[(1 + f)u_e - u\right] + (p_e - p_a)A_e \qquad (5.6)
 $$
+
+Where:
++ $\mathcal F$: thrust (N)
++ $\dot m_a$: air mass flow rate (kg/s)
++ $f$: fuel-air ratio, $\dot m_f/\dot m_a$
++ $u$: flight speed (= speed of air entering, relative to the engine) (m/s)
++ $u_e$: exhaust speed at the nozzle exit, relative to the engine (m/s)
++ $p_e$: exit pressure; $p_a$: ambient pressure (Pa)
++ $A_e$: nozzle exit area (m²)
 
 Assumes :: Steady flow; uniform exit properties; ambient pressure on the rest of the control surface; external drag on nacelle and strut counted as airframe drag, not engine thrust.
 Means :: Thrust = momentum added to the stream + a pressure term if the nozzle does not expand exactly to ambient. $\dot m_au$ is **ram drag**: the momentum the engine must absorb to swallow air at flight speed.
@@ -22,6 +49,10 @@ Two streams (turbofan: hot core H, cold bypass C), $f = \dot m_f/\dot m_{aH}$:
 $$
 \mathcal F = \dot m_{aH}\left[(1 + f)u_{eH} - u\right] + \dot m_{aC}(u_{eC} - u) \qquad (5.7)
 $$
+
+Where:
++ $\dot m_{aH}$, $\dot m_{aC}$: air mass flow through the hot core and the cold bypass (kg/s)
++ $u_{eH}$, $u_{eC}$: exhaust speed of the hot and cold streams (m/s)
 
 Static thrust ($u = 0$, $p_e = p_a$, $f \ll 1$): $\mathcal F = \dot m_au_e$ (5.14).
 
@@ -42,6 +73,10 @@ $$
 \eta_p = \frac{2u/u_e}{1 + u/u_e} = \frac{2u}{u + u_e} \;\;(5.9)
 $$
 
+Where:
++ $\eta_p$: propulsive efficiency
++ $u/u_e$: flight speed over exhaust speed
+
 Assumes :: (5.9) neglects $f$ and the pressure term.
 Means :: Fraction of the kinetic energy given to the stream that becomes useful thrust work. The rest is left behind as wasted jet kinetic energy (the jet still moves at $u_e - u$ relative to the ground).
 Apply :: $\eta_p \to 1$ only when $u_e \to u$, but then thrust per unit mass flow $\to 0$. The design answer: **move a lot of air slowly**. That is why turbofans and propellers beat turbojets at subsonic speed.
@@ -55,6 +90,12 @@ $$
 \eta_{th} = \frac{\mathcal P_s}{\dot m_fQ_R}\ \text{(shaft-power engines)} \;\;(5.11)
 $$
 
+Where:
++ $\eta_{th}$: thermal efficiency
++ $\dot m_f$: fuel mass flow rate (kg/s)
++ $Q_R$: fuel heating value (J/kg)
++ $\mathcal P_s$: shaft power delivered (W)
+
 Means :: How well the engine turns fuel energy into stream kinetic energy (or shaft power). Set by the thermodynamic cycle: pressure ratio and turbine inlet temperature.
 
 ### Propeller and overall efficiency
@@ -64,6 +105,11 @@ $$
 \eta_o = \eta_p\eta_{th} = \frac{\mathcal Fu}{\dot m_fQ_R} \;\;(5.13)
 $$
 
+Where:
++ $\eta_{pr}$: propeller efficiency
++ $\mathcal F_{pr}$: propeller thrust (N)
++ $\eta_o$: overall efficiency
+
 Apply :: $\eta_o$ is the one number that matters for range. Modern high-bypass turbofans at cruise: $\eta_o \approx 0.35$–0.4.
 
 ## Thrust specific fuel consumption
@@ -72,16 +118,25 @@ $$
 \text{TSFC} = \frac{\dot m_f}{\mathcal F} \;\;(5.22) = \frac{u}{\eta_oQ_R}
 $$
 
+Where:
++ TSFC: thrust specific fuel consumption (kg/(N·s))
+
 Means :: Fuel mass per unit time per unit thrust. Lower is better. Equivalent statement: at a given flight speed, TSFC is inversely proportional to overall efficiency.
 Apply :: Units: kg/(N·s) in SI (often quoted as kg/(kN·s) or mg/(N·s)); lb/(lbf·h) in US units (1 lb/(lbf·h) = 28.3 mg/(N·s)). Typical cruise: turbojet ~0.9–1.0 lb/(lbf·h), high-bypass turbofan ~0.55. Shaft engines use BSFC = $\dot m_f/\mathcal P_s$.
 
 ## Breguet range
 
-Level, unaccelerated flight: $\mathcal F = D$, $L = mg$, so $\mathcal Fu = mgu/(L/D)$. With (5.13) and $\dot m_f = -dm/dt$, $u\,dt = ds$:
+Level, unaccelerated flight: thrust equals drag ($\mathcal F = D$), lift equals weight ($L = mg$, $m$ = aircraft mass), so $\mathcal Fu = mgu/(L/D)$. With (5.13) and $\dot m_f = -dm/dt$, $u\,dt = ds$ ($s$ = distance flown):
 
 $$
 s = \frac{\eta_oQ_R}{g}\frac{L}{D}\ln\frac{m_1}{m_2} \qquad (5.19)
 $$
+
+Where:
++ $s$: range (m)
++ $g$: gravitational acceleration (m/s²)
++ $L/D$: lift-to-drag ratio
++ $m_1$, $m_2$: aircraft mass at the start and end of cruise (kg)
 
 Assumes :: $\eta_o$, $L/D$ and $Q_R$ constant along the cruise; level flight; fuel is the only mass change.
 Means :: Range is a product of three independent figures of merit: propulsion ($\eta_o$), fuel ($Q_R$), aerodynamics ($L/D$), times a structural one ($\ln$ of the mass ratio).
@@ -89,4 +144,4 @@ Apply :: $\eta_o = 0.3$, $Q_R = 43$ MJ/kg, $L/D = 17$, $m_1/m_2 = 1.3$: $s = 587
 
 ## Static (takeoff) thrust and the energy cost of thrust
 
-For fixed thrust, kinetic-energy power needed is $\mathcal F u_e/2$ when static. Getting thrust with low $u_e$ (large $\dot m$) costs less power: the helicopter and the high-bypass fan exploit this. Hill & Peterson's Eq. (5.15) expresses static thrust per unit power for a given thermal efficiency and fuel flow. [TODO: copy (5.15) exactly; the extracted text is garbled]
+For fixed thrust, the kinetic-energy power needed is $\mathcal F u_e/2$ when static (rate of kinetic energy given to the jet, $\tfrac12\dot m u_e^2$, with $\mathcal F = \dot m u_e$). Getting thrust with low $u_e$ (large $\dot m$) costs less power: the helicopter and the high-bypass fan exploit this. Hill & Peterson's Eq. (5.15) expresses static thrust per unit power for a given thermal efficiency and fuel flow. [TODO: copy (5.15) exactly; the extracted text is garbled]

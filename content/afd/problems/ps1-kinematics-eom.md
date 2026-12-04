@@ -1,6 +1,6 @@
 # Set 1: kinematics, EOM, trim
 
-Practice problems. Problem 1 is the course handout example; the rest are written for review with numbers chosen for easy checking. Solutions are hidden; click to expand.
+Practice problems. Problem 1 is the course handout example; the rest are written for review with numbers chosen for easy checking. Solutions are hidden; click to expand. Symbols follow the topic notes; any symbol not named in a problem is defined in [Glossary and symbols](../glossary.md).
 
 ## 1. Body vector to inertial components (course handout)
 

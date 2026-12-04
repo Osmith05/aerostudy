@@ -16,6 +16,19 @@ Automatic flight control systems reduce pilot workload and improve safety. They 
 
 More capability means more sensors and servos, more weight and cost, and a longer, more expensive certification.
 
+
+## Key terms
+
+AFCS :: automatic flight control system (autopilot and related functions).
+Command (reference) :: the desired value $r$ of a controlled variable, e.g. a target altitude.
+Tracking error :: command minus measured value.
+Cascaded (inner/outer) loops :: nested feedback loops where the outer loop's output is the inner loop's command.
+PID controller :: a controller whose output is a weighted sum of the error (P, proportional), its integral (I) and its derivative (D).
+Plant :: the system being controlled (here, the airplane dynamics).
+FADEC :: full authority digital engine control.
+Wing leveler :: the simplest autopilot; holds the wings level using a roll gyro and aileron servo.
+Flight path angle :: $\gamma$, angle of the velocity vector above the horizon; $\theta \approx \gamma$ when $\alpha$ is small and constant.
+
 ## Cascaded (inner/outer loop) control
 
 The states we want to control (altitude, heading) are not commanded directly by any control surface. Cascaded loops handle that: an outer loop turns the tracking error into a command for an inner-loop state that the control surface *can* drive.
@@ -31,13 +44,14 @@ flowchart LR
   G -- "y_o" --> S1
 ```
 
+- $r$ = outer command; $e_o$, $e_i$ = outer and inner errors; $u$ = control-surface command; $G(s)$ = airplane transfer function.
 - $H_i(s)$ drives the inner variable $y_i$ to its command.
 - $H_o(s)$ drives the outer variable $y_o$ to $r$ by choosing the inner command.
 - The inner loop must be faster than the outer loop.
 
 ## Altitude hold
 
-Goal: hold $h_d$ with the elevator. Stability axes assumed, so $\theta_0 = 0$.
+Goal: hold desired altitude $h_d$ with the elevator. Stability axes assumed (body $x$ axis aligned with the trim velocity), so $\theta_0 = 0$.
 
 - Outer loop $H_h(s)$ (typically PD): altitude error → pitch-attitude command $\theta_d$.
 - Inner loop $H_\theta(s)$ (typically PID): pitch error → elevator command.
@@ -49,7 +63,7 @@ Gains are tuned with transfer-function analysis and simulated closed-loop step/i
 
 ## Roll controller (bank-angle hold)
 
-Part of any basic AFCS (wing levelers and up). Goal: roll to commanded bank $\phi_d$ and hold.
+Part of any basic AFCS (wing levelers and up). Goal: roll to commanded bank $\phi_d$ and hold. $p_d$ = commanded roll rate; $K_p$, $K_i$, $K_D$ = proportional, integral and derivative gains.
 
 | Block | Role | Typical form |
 |---|---|---|
@@ -62,7 +76,7 @@ The yaw damper suppresses the high-frequency (Dutch roll) yaw while the washout 
 
 ### DC-8 example (class notes)
 
-Sea level, $u_0 = 243.5$ ft/s ($M \approx 0.218$). States $[\delta\beta, \delta p, \delta\phi, \delta r]$, controls $[\delta_a, \delta_r]$.
+Sea level, trim speed $u_0 = 243.5$ ft/s (Mach $M \approx 0.218$). States $[\delta\beta, \delta p, \delta\phi, \delta r]$, controls $[\delta_a, \delta_r]$.
 
 $$
 A_{lat} = \begin{bmatrix}
@@ -81,7 +95,7 @@ $$
 
 [TODO: handwritten matrix. Its characteristic polynomial computes to $s^4 + 28.3s^3 + 33.3s^2 + 53.3s - 3.07$ while the notes give $\ldots + 51.7s - 3.5$, so one entry is probably misread. The first row also looks scaled (no $-1$ in the $r$ column, 32.2 instead of $g/u_0$); check the source]
 
-Transfer functions as given in the notes (common denominator $\Delta(s) = s^4 + 28.3s^3 + 33.3s^2 + 51.7s - 3.5$):
+Transfer functions as given in the notes (common denominator, the characteristic polynomial $\Delta(s) = s^4 + 28.3s^3 + 33.3s^2 + 51.7s - 3.5$):
 
 | Transfer function | Numerator |
 |---|---|

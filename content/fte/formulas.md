@@ -1,8 +1,10 @@
 # Formula sheet: Flight Test Engineering
 
-Built from the course reference sheets (PerfEqsF3, FQEqsF3, Pitot Statics Summary Cluebag). $\gamma = 1.4$, $R = 1716$ ft²/(s²·°R), $P_{SL} = 2116.2$ lb/ft², $\rho_{SL} = 0.0023769$ slug/ft³, $T_{SL} = 288.15$ K, $a_{SL} = 1116.4$ ft/s $= 661.48$ kt, 1 kt = 1.689 ft/s, 1 nm = 6076.1 ft.
+Built from the course reference sheets (PerfEqsF3, FQEqsF3, Pitot Statics Summary Cluebag). $\gamma = 1.4$, $R = 1716$ ft²/(s²·°R), $P_{SL} = 2116.2$ lb/ft², $\rho_{SL} = 0.0023769$ slug/ft³, $T_{SL} = 288.15$ K, $a_{SL} = 1116.4$ ft/s $= 661.48$ kt, 1 kt = 1.689 ft/s, 1 nm = 6076.1 ft. Every symbol is defined under its section and in [Glossary and symbols](glossary.md). Subscript $SL$ = sea-level standard; subscript $t$ (or $test$) = test day; subscript $s$ (or $std$) = standard day.
 
 ## Atmosphere
+
+Symbols: $\theta$, $\delta$, $\sigma$ temperature, pressure and density ratios to sea level; $T$ temperature (K or °R); $P$ pressure (lb/ft²); $\rho$ density (slug/ft³); $H$ geopotential altitude (ft); $H_c$ pressure altitude (ft); $a$ speed of sound; $\gamma$ ratio of specific heats; $R$ gas constant; $\Delta H_{tapeline}$ true height change; $T_{test}$, $T_{std}$ actual and standard temperature.
 
 | | Troposphere ($H \le 36{,}089$ ft) | Stratosphere ($36{,}089$–$65{,}617$ ft) |
 |---|---|---|
@@ -14,6 +16,8 @@ Built from the course reference sheets (PerfEqsF3, FQEqsF3, Pitot Statics Summar
 $P = \rho RT$, $\;\sigma = \delta/\theta$, $\;a = \sqrt{\gamma RT} = a_{SL}\sqrt\theta$, $\;\Delta H_{tapeline} = \Delta H_c\,T_{test}/T_{std}$
 
 ## Air data
+
+Symbols: $P_T$ total (pitot) pressure; $P_a$ true ambient static pressure; $P_s$ pressure at the static port; $q_c$ impact pressure; $\Delta P_p$ static position error; subscripts $i$ indicated, $ic$ instrument corrected, $c$ calibrated; $\Delta(\ )_{ic}$ instrument correction, $\Delta(\ )_{pc}$ position correction; $H$ altitude; $V$ airspeed; $M$ Mach number; $V_t$, $V_e$, $V_c$ true, equivalent and calibrated airspeed; $f$ compressibility factor; $\bar q$ dynamic pressure; $T_T$ total temperature; $T_a$ ambient temperature; $T_{ic}$ probe temperature; $K_t$ probe recovery factor; $d$ grid height above the tower reference; $g$ gravity.
 
 | Quantity | Formula |
 |---|---|
@@ -33,11 +37,15 @@ $P = \rho RT$, $\;\sigma = \delta/\theta$, $\;a = \sqrt{\gamma RT} = a_{SL}\sqrt
 
 ## Aerodynamics
 
+Symbols: $L$, $D$ lift and drag (lb); $S$ wing area (ft²); $C_L$, $C_D$ lift and drag coefficients; $C_{D_0}$ parasite drag coefficient; $k$ induced drag factor; $AR$ aspect ratio; $e$ Oswald efficiency; $n$ load factor; $W$ weight (lb).
+
 $$
 L = \bar qSC_L,\quad D = \bar qSC_D,\quad C_D = C_{D_0} + kC_L^2,\quad k = \frac{1}{\pi AR\,e},\quad C_L = \frac{nW}{\bar qS} = \frac{nW}{1481\,\delta M^2S}
 $$
 
 ## Standardization
+
+Symbols: $X$ any measured quantity; hat = model prediction; $V_S$ stall speed; $V_{IW}$, $P_{IW}$ weight- and density-corrected velocity and power; $P$ power required; $\dot W_f$ fuel flow (lb/hr).
 
 | Method | Formula |
 |---|---|
@@ -49,12 +57,16 @@ $$
 
 ## Takeoff
 
+Symbols: $S_g$ ground roll; $S_a$ air distance to 50 ft; $V_{TO}$ liftoff speed; $V_{50}$ speed at 50 ft; $T$ thrust; $\mu$ rolling friction coefficient.
+
 $$
 S_g = \frac{W\,V_{TO}^2}{2g\left[T - D - \mu(W - L)\right]_{avg}},\qquad
 S_a = \frac{W}{(T - D)_{avg}}\left[\frac{V_{50}^2 - V_{TO}^2}{2g} + 50\right]
 $$
 
 ## Energy
+
+Symbols: $E_s$ specific energy (ft); $h$, $H$ altitude (ft); $P_s$ specific excess power (ft/s); $P_a$, $P_r$ power available and required (here not pressure); $F_n$ net thrust; $dH/dt$ rate of climb.
 
 $$
 E_s = h + \frac{V^2}{2g},\qquad
@@ -65,11 +77,15 @@ Tapeline rate of climb: $\left(\tfrac{dH}{dt}\right)_{tape} = \tfrac{T_t}{T_s}\l
 
 ## Turns
 
+Symbols: $R$ turn radius (ft); $\omega$ turn rate (rad/s); $n$ load factor; $\phi$ bank angle.
+
 $$
 R = \frac{V^2}{g\sqrt{n^2 - 1}},\qquad \omega = \frac{g\sqrt{n^2 - 1}}{V},\qquad n = \sqrt{\left(\frac{\omega V}{g}\right)^2 + 1},\qquad \text{level: } n = \frac{1}{\cos\phi}
 $$
 
 ## Cruise
+
+Symbols: $SR$ specific range (nm/lb); $RF$ range factor; $TSFC$ (or $c_t$) thrust specific fuel consumption; $c$ brake specific fuel consumption; $\eta_p$ propeller efficiency; $R$ range; $E$ endurance; $W_0$, $W_1$ start and end weight.
 
 | Quantity | Formula |
 |---|---|
@@ -83,11 +99,15 @@ $$
 
 ## Stall
 
+Symbols: $C_{L,max}$ maximum lift coefficient; $V_{SR}$ 1-g reference stall speed; $V_{CL_{max}}$ calibrated airspeed at $C_{L,max}$; $n_{zw}$ load factor normal to the flight path at that moment.
+
 $$
 V_S = \sqrt{\frac{2nW}{\rho SC_{L,max}}},\qquad V_{SR} = \frac{V_{CL_{max}}}{\sqrt{n_{zw}}}\;\text{(Part 25)}
 $$
 
 ## Flying qualities
+
+Symbols: $\omega_n$ natural frequency; $\omega_d$ damped frequency; $\zeta$ damping ratio; Re, Im real and imaginary parts of the pole; $\delta$ log decrement (here not pressure ratio); $x_n$ amplitude of the $n$-th peak; $\Delta t$ sample interval; $T$ record length; $SM$ static margin; $x_n$ (in $SM$) neutral point and $x_{cg}$ c.g. position; $\bar c$ mean aerodynamic chord; $p$, $q$, $r$ roll, pitch, yaw rates; $b$ wingspan; $V$ true airspeed.
 
 | Quantity | Formula |
 |---|---|

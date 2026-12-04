@@ -7,6 +7,22 @@ sources: Lectures 2.1 Day in the Life, 2.2 Test Conduct 1 Communications, 2.3 Te
 
 Clear duties, standard terminology and defined lines of control are what make a test mission safe and efficient. Terms here follow Air Force and Navy test practice; other organizations vary in detail, but the point is a disciplined method.
 
+
+## Key terms
+
+Control room :: the ground station where engineers watch real-time telemetry and talk to the aircrew.
+PIC :: pilot in command, the pilot legally responsible for the aircraft.
+TC :: test conductor (see the roles table).
+Initial conditions :: the airspeed, altitude and configuration the aircraft must be stabilized at before a maneuver starts.
+Data band :: the tolerance on test conditions (e.g. ±5 kt) within which the data point counts.
+Terminate criteria :: pre-set limits (airspeed, g, angle of attack) at which the maneuver is stopped.
+EPs :: emergency procedures.
+VMC :: visual meteorological conditions: weather good enough to fly by visual reference.
+MOA :: military operations area, a block of special-use airspace.
+TOLD :: takeoff and landing data (speeds and distances for the day's weight and weather).
+NOTAM :: notice to air missions: published temporary changes or hazards (closed runways, airspace restrictions).
+Deficiency :: a shortcoming of the system found during test that should be fixed or accepted by the program.
+
 ## Test control modes
 
 | Mode | Used for |
