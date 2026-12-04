@@ -29,6 +29,16 @@
       "term": "Anderson, 6th ed.",
       "accent": "coral",
       "description": "Core equations of aerodynamics with their assumptions, meaning and use: potential flow, airfoils and wings, compressible flow and shocks, viscous flow and boundary layers."
+    },
+    {
+      "id": "prop",
+      "path": "content/prop",
+      "code": "Prop",
+      "short": "Propulsion",
+      "title": "Propulsion",
+      "term": "Hill & Peterson, 2nd ed.",
+      "accent": "lime",
+      "description": "Core propulsion equations with their assumptions, meaning and use: thrust and efficiencies, ramjet, turbojet and turbofan cycles, rocket performance, thrust chambers and nozzles, turbopumps."
     }
   ]
 }

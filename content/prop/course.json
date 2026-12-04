@@ -1,0 +1,146 @@
+{
+  "code": "Prop",
+  "title": "Propulsion",
+  "term": "Hill & Peterson, Mechanics and Thermodynamics of Propulsion",
+  "accent": "lime",
+  "index": "index.md",
+  "sections": [
+    {
+      "title": "Topic notes",
+      "numbered": true,
+      "items": [
+        {
+          "slug": "control-volume",
+          "title": "Control-volume laws for fluid streams",
+          "file": "notes/01-control-volume.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "gas-thermo",
+          "title": "Thermodynamics of gases and mixtures",
+          "file": "notes/02-gas-thermo.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "combustion",
+          "title": "Combustion thermochemistry and equilibrium",
+          "file": "notes/03-combustion.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "thrust-efficiency",
+          "title": "Thrust, efficiencies and range",
+          "file": "notes/04-thrust-efficiency.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "ramjet",
+          "title": "The ramjet",
+          "file": "notes/05-ramjet.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "turbojet",
+          "title": "Turbojet cycle analysis",
+          "file": "notes/06-turbojet.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "turbofan-turboprop",
+          "title": "Turbofan, turboprop and turboshaft",
+          "file": "notes/07-turbofan-turboprop.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "engine-performance",
+          "title": "Engine performance and corrected parameters",
+          "file": "notes/08-engine-performance.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "rocket-vehicles",
+          "title": "Rocket vehicle performance and staging",
+          "file": "notes/09-rocket-vehicles.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "space-missions",
+          "title": "Electric propulsion and space missions",
+          "file": "notes/10-space-missions.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "thrust-chambers",
+          "title": "Rocket thrust chambers and nozzles",
+          "file": "notes/11-thrust-chambers.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "rocket-heat-transfer",
+          "title": "Rocket heat transfer and cooling",
+          "file": "notes/12-rocket-heat-transfer.md",
+          "kind": "notes"
+        },
+        {
+          "slug": "turbopumps",
+          "title": "Turbomachinery for liquid rockets",
+          "file": "notes/13-turbopumps.md",
+          "kind": "notes"
+        }
+      ]
+    },
+    {
+      "title": "Review",
+      "items": [
+        {
+          "slug": "equation-map",
+          "title": "Which equation applies?",
+          "file": "equation-map.md",
+          "wide": true
+        },
+        {
+          "slug": "formulas",
+          "title": "Formula sheet",
+          "file": "formulas.md",
+          "wide": true
+        },
+        {
+          "slug": "concepts",
+          "title": "Key concepts",
+          "file": "concepts.md"
+        },
+        {
+          "slug": "flashcards",
+          "title": "Flashcards",
+          "file": "flashcards.md",
+          "type": "flashcards"
+        }
+      ]
+    },
+    {
+      "title": "Practice",
+      "items": [
+        {
+          "slug": "ps1-airbreathing",
+          "title": "Set 1: airbreathing engines",
+          "file": "problems/ps1-airbreathing.md"
+        },
+        {
+          "slug": "ps2-rockets",
+          "title": "Set 2: rockets",
+          "file": "problems/ps2-rockets.md"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "items": [
+        {
+          "slug": "sources",
+          "title": "Sources and chapter map",
+          "file": "sources.md"
+        }
+      ]
+    }
+  ]
+}
